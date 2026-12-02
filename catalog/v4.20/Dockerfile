@@ -1,6 +1,6 @@
 # The base image is expected to contain
 # /bin/opm (with a serve subcommand) and /bin/grpc_health_probe
-FROM registry.redhat.io/openshift4/ose-operator-registry-rhel9:v4.20
+FROM registry.redhat.io/openshift4/ose-operator-registry-rhel9:v4.23.0
 
 ARG OPENDATAHUB_OPERATOR_BUNDLE_GIT_COMMIT=
 ARG OPENDATAHUB_OPERATOR_BUNDLE_GIT_URL=
