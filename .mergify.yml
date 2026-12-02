@@ -24,7 +24,7 @@ pull_request_rules:
       rebase: {}
   - name: Close stale PR
     conditions:
-      - status-success=build
+      - check-success=build
       - -closed
       - updated-at < 30 days 0 hours 0 minutes ago
     actions:
