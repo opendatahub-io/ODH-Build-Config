@@ -98,6 +98,8 @@ ARG ODH_TRAINER_OPERATOR_GIT_URL=
 ARG ODH_TRAINER_OPERATOR_GIT_COMMIT=
 ARG ODH_LLM_D_KV_PVC_EVICTOR_GIT_URL=
 ARG ODH_LLM_D_KV_PVC_EVICTOR_GIT_COMMIT=
+ARG ODH_RHAII_DASHBOARD_GIT_URL=
+ARG ODH_RHAII_DASHBOARD_GIT_COMMIT=
 
 # Core bundle labels.
 LABEL operators.operatorframework.io.bundle.mediatype.v1=registry+v1
@@ -210,7 +212,9 @@ LABEL \
       odh-trainer-operator.git.url="${ODH_TRAINER_OPERATOR_GIT_URL}" \
       odh-trainer-operator.git.commit="${ODH_TRAINER_OPERATOR_GIT_COMMIT}" \
       odh-llm-d-kv-pvc-evictor.git.url="${ODH_LLM_D_KV_PVC_EVICTOR_GIT_URL}" \
-      odh-llm-d-kv-pvc-evictor.git.commit="${ODH_LLM_D_KV_PVC_EVICTOR_GIT_COMMIT}"
+      odh-llm-d-kv-pvc-evictor.git.commit="${ODH_LLM_D_KV_PVC_EVICTOR_GIT_COMMIT}" \
+      odh-rhaii-dashboard.git.url="${ODH_RHAII_DASHBOARD_GIT_URL}" \
+      odh-rhaii-dashboard.git.commit="${ODH_RHAII_DASHBOARD_GIT_COMMIT}"
 
 LABEL com.redhat.component="odh-operator-bundle" \
       description="odh-operator-bundle" \
