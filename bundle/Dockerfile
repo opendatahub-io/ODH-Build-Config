@@ -106,6 +106,8 @@ ARG ODH_EVAL_HUB_LM_EVAL_GIT_URL=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT=
 ARG ODH_SYNTHETIC_E2E_GIT_URL=
 ARG ODH_SYNTHETIC_E2E_GIT_COMMIT=
+ARG ODH_EVAL_HUB_PROMPTFOO_GIT_URL=
+ARG ODH_EVAL_HUB_PROMPTFOO_GIT_COMMIT=
 
 # Core bundle labels.
 LABEL operators.operatorframework.io.bundle.mediatype.v1=registry+v1
@@ -226,7 +228,9 @@ LABEL \
       odh-eval-hub-lm-eval.git.url="${ODH_EVAL_HUB_LM_EVAL_GIT_URL}" \
       odh-eval-hub-lm-eval.git.commit="${ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT}" \
       odh-synthetic-e2e.git.url="${ODH_SYNTHETIC_E2E_GIT_URL}" \
-      odh-synthetic-e2e.git.commit="${ODH_SYNTHETIC_E2E_GIT_COMMIT}"
+      odh-synthetic-e2e.git.commit="${ODH_SYNTHETIC_E2E_GIT_COMMIT}" \
+      odh-eval-hub-promptfoo.git.url="${ODH_EVAL_HUB_PROMPTFOO_GIT_URL}" \
+      odh-eval-hub-promptfoo.git.commit="${ODH_EVAL_HUB_PROMPTFOO_GIT_COMMIT}"
 
 LABEL com.redhat.component="odh-operator-bundle" \
       description="odh-operator-bundle" \
