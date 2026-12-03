@@ -98,6 +98,8 @@ ARG ODH_TRAINER_OPERATOR_GIT_URL=
 ARG ODH_TRAINER_OPERATOR_GIT_COMMIT=
 ARG ODH_LLM_D_KV_PVC_EVICTOR_GIT_URL=
 ARG ODH_LLM_D_KV_PVC_EVICTOR_GIT_COMMIT=
+ARG ODH_MOD_ARCH_AI_SAFETY_GIT_URL=
+ARG ODH_MOD_ARCH_AI_SAFETY_GIT_COMMIT=
 ARG ODH_RHAII_DASHBOARD_GIT_URL=
 ARG ODH_RHAII_DASHBOARD_GIT_COMMIT=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_URL=
@@ -215,6 +217,8 @@ LABEL \
       odh-trainer-operator.git.commit="${ODH_TRAINER_OPERATOR_GIT_COMMIT}" \
       odh-llm-d-kv-pvc-evictor.git.url="${ODH_LLM_D_KV_PVC_EVICTOR_GIT_URL}" \
       odh-llm-d-kv-pvc-evictor.git.commit="${ODH_LLM_D_KV_PVC_EVICTOR_GIT_COMMIT}" \
+      odh-mod-arch-ai-safety.git.url="${ODH_MOD_ARCH_AI_SAFETY_GIT_URL}" \
+      odh-mod-arch-ai-safety.git.commit="${ODH_MOD_ARCH_AI_SAFETY_GIT_COMMIT}" \
       odh-rhaii-dashboard.git.url="${ODH_RHAII_DASHBOARD_GIT_URL}" \
       odh-rhaii-dashboard.git.commit="${ODH_RHAII_DASHBOARD_GIT_COMMIT}" \
       odh-eval-hub-lm-eval.git.url="${ODH_EVAL_HUB_LM_EVAL_GIT_URL}" \
