@@ -115,8 +115,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:06b6f6e04d5e48faf0479a8d5801cb139eb88697ed37f06e92d69b85d9d193d2"
-    createdAt: "2026-12-07T08:19:51Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:820d8c94f9ffc3fe811d96afa8f7e733ef1f7a558b2be240c67d35a00f5745d3"
+    createdAt: "2026-12-07T08:33:43Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1593,7 +1593,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_KUBE_AUTH_PROXY_IMAGE
                   value: "quay.io/opendatahub/odh-kube-auth-proxy@sha256:cceef48808b1a22f34aa07186c1c4a7adb9a0eb0632332e2c67fbb364f1a1f6b"
                 - name: RELATED_IMAGE_ODH_MAAS_API_IMAGE
-                  value: "quay.io/opendatahub/maas-api@sha256:159a85c8a2ea8e72aa1f428715cc2dc68bd7b7ebe8d22fcf4b3eddda475889b8"
+                  value: "quay.io/opendatahub/maas-api@sha256:84a3d5b2bec4ffafd7acb5ecc7d91f91806d40442b668da4ae8920d9df1a1afc"
                 - name: RELATED_IMAGE_ODH_TRUSTYAI_RAGAS_LLS_PROVIDER_DSP_IMAGE
                   value: "quay.io/opendatahub/llama-stack-provider-ragas@sha256:fa46ce6a3dd16b0eb8e06c71f99b761d742599e569ed91f7b727149bc1085520"
                 - name: RELATED_IMAGE_ODH_TRAINING_CUDA121_TORCH24_PY311_IMAGE
@@ -1637,7 +1637,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_MOD_ARCH_AUTOML_IMAGE
                   value: "quay.io/opendatahub/odh-mod-arch-automl@sha256:8bdf3ff9d3caa919aef9e20578c0c6ee60408c49153f148bfff59cfb60ea014e"
                 - name: RELATED_IMAGE_ODH_MAAS_CONTROLLER_IMAGE
-                  value: "quay.io/opendatahub/maas-controller@sha256:62eb4476716736512693f4eb267f7378ed86dbf7c1a3eb33602b5c9161cd7722"
+                  value: "quay.io/opendatahub/maas-controller@sha256:9511cd09c0c410385dac2f87d06d92e3abafd4d9d7b8b242c5502daf022e9f91"
                 - name: RELATED_IMAGE_ODH_AUTORAG_IMAGE
                   value: "quay.io/opendatahub/odh-autorag@sha256:9380655b1f564014b50c649d7a30be254d0c8cc1121fb17230ce4a8188aff71c"
                 - name: RELATED_IMAGE_ODH_AUTOML_IMAGE
@@ -1777,7 +1777,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_PRAXIS_GRID_ENROLLMENT_IMAGE
                   value: "quay.io/opendatahub/odh-praxis-grid-enrollment@sha256:93143d80e1501d0a3bfc0ffc8b315bb90d63586976a4bada44cf79bbefae9c24"
                 - name: RELATED_IMAGE_ODH_MAAS_DISCOVERY_IMAGE
-                  value: "quay.io/opendatahub/odh-maas-discovery@sha256:dd0461df3f62070e2a73c65ba043bf7e341bf14115236863712e7caea46c7bce"
+                  value: "quay.io/opendatahub/odh-maas-discovery@sha256:0ed633e2a3e4b9661b56a1d02bc99aec2d5a95b08ebaf53b15d43783824e378a"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_BASELINE_CPU_PY312_C9S_IMAGE
                   value: "quay.io/opendatahub/odh-workbench-jupyter-baseline-cpu-py312-c9s@sha256:79b28c8329b5c5ac7e104bcbbac64878f542eb5c56f97a672c40607c82d65728"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_CODESERVER_BASELINE_CPU_PY312_C9S_IMAGE
@@ -1890,7 +1890,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:06b6f6e04d5e48faf0479a8d5801cb139eb88697ed37f06e92d69b85d9d193d2"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:820d8c94f9ffc3fe811d96afa8f7e733ef1f7a558b2be240c67d35a00f5745d3"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1942,7 +1942,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:06b6f6e04d5e48faf0479a8d5801cb139eb88697ed37f06e92d69b85d9d193d2"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:820d8c94f9ffc3fe811d96afa8f7e733ef1f7a558b2be240c67d35a00f5745d3"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2280,8 +2280,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-06b6f6e04d5e48faf0479a8d5801cb139eb88697ed37f06e92d69b85d9d193d2-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:06b6f6e04d5e48faf0479a8d5801cb139eb88697ed37f06e92d69b85d9d193d2"
+  - name: opendatahub-operator-820d8c94f9ffc3fe811d96afa8f7e733ef1f7a558b2be240c67d35a00f5745d3-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:820d8c94f9ffc3fe811d96afa8f7e733ef1f7a558b2be240c67d35a00f5745d3"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:e65a6d34faf1d1ac182247719820fb575fd1bbd2552cb75f8343795ea8d393f4"
   - name: odh_dashboard_image
@@ -2379,7 +2379,7 @@ spec:
   - name: odh_kube_auth_proxy_image
     image: "quay.io/opendatahub/odh-kube-auth-proxy@sha256:cceef48808b1a22f34aa07186c1c4a7adb9a0eb0632332e2c67fbb364f1a1f6b"
   - name: odh_maas_api_image
-    image: "quay.io/opendatahub/maas-api@sha256:159a85c8a2ea8e72aa1f428715cc2dc68bd7b7ebe8d22fcf4b3eddda475889b8"
+    image: "quay.io/opendatahub/maas-api@sha256:84a3d5b2bec4ffafd7acb5ecc7d91f91806d40442b668da4ae8920d9df1a1afc"
   - name: odh_trustyai_ragas_lls_provider_dsp_image
     image: "quay.io/opendatahub/llama-stack-provider-ragas@sha256:fa46ce6a3dd16b0eb8e06c71f99b761d742599e569ed91f7b727149bc1085520"
   - name: odh_training_cuda121_torch24_py311_image
@@ -2423,7 +2423,7 @@ spec:
   - name: odh_mod_arch_automl_image
     image: "quay.io/opendatahub/odh-mod-arch-automl@sha256:8bdf3ff9d3caa919aef9e20578c0c6ee60408c49153f148bfff59cfb60ea014e"
   - name: odh_maas_controller_image
-    image: "quay.io/opendatahub/maas-controller@sha256:62eb4476716736512693f4eb267f7378ed86dbf7c1a3eb33602b5c9161cd7722"
+    image: "quay.io/opendatahub/maas-controller@sha256:9511cd09c0c410385dac2f87d06d92e3abafd4d9d7b8b242c5502daf022e9f91"
   - name: odh_autorag_image
     image: "quay.io/opendatahub/odh-autorag@sha256:9380655b1f564014b50c649d7a30be254d0c8cc1121fb17230ce4a8188aff71c"
   - name: odh_automl_image
@@ -2563,7 +2563,7 @@ spec:
   - name: odh_praxis_grid_enrollment_image
     image: "quay.io/opendatahub/odh-praxis-grid-enrollment@sha256:93143d80e1501d0a3bfc0ffc8b315bb90d63586976a4bada44cf79bbefae9c24"
   - name: odh_maas_discovery_image
-    image: "quay.io/opendatahub/odh-maas-discovery@sha256:dd0461df3f62070e2a73c65ba043bf7e341bf14115236863712e7caea46c7bce"
+    image: "quay.io/opendatahub/odh-maas-discovery@sha256:0ed633e2a3e4b9661b56a1d02bc99aec2d5a95b08ebaf53b15d43783824e378a"
   - name: odh_workbench_jupyter_baseline_cpu_py312_c9s_image
     image: "quay.io/opendatahub/odh-workbench-jupyter-baseline-cpu-py312-c9s@sha256:79b28c8329b5c5ac7e104bcbbac64878f542eb5c56f97a672c40607c82d65728"
   - name: odh_workbench_codeserver_baseline_cpu_py312_c9s_image
