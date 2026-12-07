@@ -74,9 +74,15 @@ jobs:
             echo "bundle_changes=present" >> $GITHUB_OUTPUT
           fi
 
-      - name: Commit and push the bundle changes
+      - name: Commit and push the changes to release branch
+        uses: actions-js/push@master
         if: ${{ steps.bundle-change-check.outputs.bundle_changes == 'present' }}
-        working-directory: target_repo
-        env:
-          TARGET_BRANCH: ${{ github.ref_name }}
-        run: bash scripts/push-bundle-sync.sh "$TARGET_BRANCH"
+        with:
+          github_token: ${{ steps.app-token.outputs.token }}
+          branch: ${{ github.ref_name }}
+          message: "Sync changes from source repo"
+          repository: ${{ env.GITHUB_ORG }}/ODH-Build-Config
+          directory: target_repo
+          author_name: Openshift-AI DevOps
+          author_email: openshift-ai-devops@redhat.com
+          rebase: true
