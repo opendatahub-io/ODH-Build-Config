@@ -40,7 +40,6 @@ jobs:
         with:
           repository: ${{ env.GITHUB_ORG }}/ODH-Build-Config
           path: target_repo
-          fetch-depth: 0  # Rebasing needs the shared history with concurrent commits.
           ref: ${{ github.ref_name }}  # Use the same branch name as in the event
           token: ${{ steps.app-token.outputs.token }}
 
