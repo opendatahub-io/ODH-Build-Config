@@ -80,7 +80,7 @@ jobs:
         id: app-token
         uses: getsentry/action-github-app-token@v4.0.0
         with:
-          app_id: ${{ secrets.ODH_DEVOPS_APP_ID }}
+          app_id: ${{ vars.ODH_DEVOPS_APP_ID }}
           private_key: ${{ secrets.ODH_DEVOPS_APP_PRIVATE_KEY }}
 
       - uses: Wandalen/wretry.action@v3.8.0
