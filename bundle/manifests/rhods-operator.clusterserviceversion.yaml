@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:b5fdbcd3a48b8c342e5bfbd67db5fa8d17b8fc35b290f15bf46d71025c876f9c"
-    createdAt: "2026-12-08T14:50:57Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:7524b46bd3c715c1a4230929b5e91b5bb60417f87df3b0db68a36939042ed1b4"
+    createdAt: "2026-12-08T15:02:33Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1731,7 +1731,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_FEAST_MODULE_OPERATOR_IMAGE
                   value: "quay.io/opendatahub/odh-feast-module-operator@sha256:3e2b4ddbc39f367fc499c837046b9189b7163164500e8dd51293fa284ecfcf43"
                 - name: RELATED_IMAGE_ODH_MLSERVER_CUDA_IMAGE
-                  value: "quay.io/opendatahub/odh-mlserver-cuda@sha256:f74738efe87d6568990f8e9d631db7eb8109144f3e711c1f2cc0738223639e68"
+                  value: "quay.io/opendatahub/odh-mlserver-cuda@sha256:69b1d89067e41da0631fd3efcbfb333eba354abd20c7b613855b1e8aefdfe618"
                 - name: RELATED_IMAGE_ODH_SPARK_OPERATOR_MODULE_IMAGE
                   value: "quay.io/opendatahub/odh-spark-operator-module@sha256:cbbd2d62270505c633c3f771919952ff0f9a3d232c74c1c84715f1bf2305170f"
                 - name: RELATED_IMAGE_ODH_MCP_LIFECYCLE_OPERATOR_E2E_IMAGE
@@ -1906,7 +1906,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:b5fdbcd3a48b8c342e5bfbd67db5fa8d17b8fc35b290f15bf46d71025c876f9c"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:7524b46bd3c715c1a4230929b5e91b5bb60417f87df3b0db68a36939042ed1b4"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1958,7 +1958,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:b5fdbcd3a48b8c342e5bfbd67db5fa8d17b8fc35b290f15bf46d71025c876f9c"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:7524b46bd3c715c1a4230929b5e91b5bb60417f87df3b0db68a36939042ed1b4"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2295,8 +2295,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-b5fdbcd3a48b8c342e5bfbd67db5fa8d17b8fc35b290f15bf46d71025c876f9c-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:b5fdbcd3a48b8c342e5bfbd67db5fa8d17b8fc35b290f15bf46d71025c876f9c"
+  - name: opendatahub-operator-7524b46bd3c715c1a4230929b5e91b5bb60417f87df3b0db68a36939042ed1b4-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:7524b46bd3c715c1a4230929b5e91b5bb60417f87df3b0db68a36939042ed1b4"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:e65a6d34faf1d1ac182247719820fb575fd1bbd2552cb75f8343795ea8d393f4"
   - name: odh_dashboard_image
@@ -2518,7 +2518,7 @@ spec:
   - name: odh_feast_module_operator_image
     image: "quay.io/opendatahub/odh-feast-module-operator@sha256:3e2b4ddbc39f367fc499c837046b9189b7163164500e8dd51293fa284ecfcf43"
   - name: odh_mlserver_cuda_image
-    image: "quay.io/opendatahub/odh-mlserver-cuda@sha256:f74738efe87d6568990f8e9d631db7eb8109144f3e711c1f2cc0738223639e68"
+    image: "quay.io/opendatahub/odh-mlserver-cuda@sha256:69b1d89067e41da0631fd3efcbfb333eba354abd20c7b613855b1e8aefdfe618"
   - name: odh_spark_operator_module_image
     image: "quay.io/opendatahub/odh-spark-operator-module@sha256:cbbd2d62270505c633c3f771919952ff0f9a3d232c74c1c84715f1bf2305170f"
   - name: odh_mcp_lifecycle_operator_e2e_image
