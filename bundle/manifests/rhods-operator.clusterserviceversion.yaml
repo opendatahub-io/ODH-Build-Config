@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:8d7bb01eebcee34969468d32aa289499c690e2c79d15c8a616070e33da1659eb"
-    createdAt: "2026-12-08T05:57:53Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:f2af4ce39c6ce3ff97a97546358f20b2e74ed39c0b39f35e6137f4dcaefd1d81"
+    createdAt: "2026-12-08T06:13:27Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1595,7 +1595,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_MODEL_REGISTRY_JOB_ASYNC_UPLOAD_IMAGE
                   value: "quay.io/opendatahub/model-registry-job-async-upload@sha256:0045831a7ed3c8ff89f90c0a2374594d60b455c036edf7d80d3fb0393ca440c5"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_PYTORCH_LLMCOMPRESSOR_CUDA_PY312_IMAGE
-                  value: "quay.io/opendatahub/odh-workbench-jupyter-pytorch-llmcompressor-cuda-py312-ubi9@sha256:8e99a5fd1cdc22ecfdee487dd29c20276bf7847feee733aae0e7155177902d7d"
+                  value: "quay.io/opendatahub/odh-workbench-jupyter-pytorch-llmcompressor-cuda-py312-ubi9@sha256:09ef90df989a242d03b3f4f3cd20fba8f2edc36d5eb0c99fd7b3e47723e91b8a"
                 - name: RELATED_IMAGE_ODH_PIPELINE_RUNTIME_PYTORCH_LLMCOMPRESSOR_CUDA_PY312_IMAGE
                   value: "quay.io/opendatahub/odh-pipeline-runtime-pytorch-llmcompressor-cuda-py312-ubi9@sha256:f643537f0901617d414a11493534ea59960bdd402dfa1211517a75c22d88cf11"
                 - name: RELATED_IMAGE_ODH_MODEL_METADATA_COLLECTION_IMAGE
@@ -1904,7 +1904,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:8d7bb01eebcee34969468d32aa289499c690e2c79d15c8a616070e33da1659eb"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:f2af4ce39c6ce3ff97a97546358f20b2e74ed39c0b39f35e6137f4dcaefd1d81"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1956,7 +1956,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:8d7bb01eebcee34969468d32aa289499c690e2c79d15c8a616070e33da1659eb"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:f2af4ce39c6ce3ff97a97546358f20b2e74ed39c0b39f35e6137f4dcaefd1d81"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2293,8 +2293,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-8d7bb01eebcee34969468d32aa289499c690e2c79d15c8a616070e33da1659eb-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:8d7bb01eebcee34969468d32aa289499c690e2c79d15c8a616070e33da1659eb"
+  - name: opendatahub-operator-f2af4ce39c6ce3ff97a97546358f20b2e74ed39c0b39f35e6137f4dcaefd1d81-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:f2af4ce39c6ce3ff97a97546358f20b2e74ed39c0b39f35e6137f4dcaefd1d81"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:e65a6d34faf1d1ac182247719820fb575fd1bbd2552cb75f8343795ea8d393f4"
   - name: odh_dashboard_image
@@ -2380,7 +2380,7 @@ spec:
   - name: odh_model_registry_job_async_upload_image
     image: "quay.io/opendatahub/model-registry-job-async-upload@sha256:0045831a7ed3c8ff89f90c0a2374594d60b455c036edf7d80d3fb0393ca440c5"
   - name: odh_workbench_jupyter_pytorch_llmcompressor_cuda_py312_image
-    image: "quay.io/opendatahub/odh-workbench-jupyter-pytorch-llmcompressor-cuda-py312-ubi9@sha256:8e99a5fd1cdc22ecfdee487dd29c20276bf7847feee733aae0e7155177902d7d"
+    image: "quay.io/opendatahub/odh-workbench-jupyter-pytorch-llmcompressor-cuda-py312-ubi9@sha256:09ef90df989a242d03b3f4f3cd20fba8f2edc36d5eb0c99fd7b3e47723e91b8a"
   - name: odh_pipeline_runtime_pytorch_llmcompressor_cuda_py312_image
     image: "quay.io/opendatahub/odh-pipeline-runtime-pytorch-llmcompressor-cuda-py312-ubi9@sha256:f643537f0901617d414a11493534ea59960bdd402dfa1211517a75c22d88cf11"
   - name: odh_model_metadata_collection_image
