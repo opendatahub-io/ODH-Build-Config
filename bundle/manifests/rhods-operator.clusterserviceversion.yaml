@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:544e6cb7f2ee142257faa1bc51c0dadc741d2b1cbb5d46b404bd14f5fa726cb9"
-    createdAt: "2026-12-09T19:00:43Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:69e421979fc19209192f1cc99ac12a9d47262dd7b37562a20287ff102aa82f37"
+    createdAt: "2026-12-09T19:06:19Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1761,7 +1761,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_TRUSTYAI_MODULE_OPERATOR_IMAGE
                   value: "quay.io/opendatahub/odh-trustyai-module-operator@sha256:14bd2a57a1c43d32429385552134ba544aa644f2114d636584bbcb8e50c18249"
                 - name: RELATED_IMAGE_ODH_MOD_ARCH_NOTEBOOKS_IMAGE
-                  value: "quay.io/opendatahub/odh-mod-arch-notebooks@sha256:a34aa65f11247c51ddf400034de2d3d118ecdab7357a1e2f0e5a3ddcfb5da01c"
+                  value: "quay.io/opendatahub/odh-mod-arch-notebooks@sha256:9e32c7d2ddddfbf7e664e3db824ca6691875043e19d84f8ea87db9daa16df547"
                 - name: RELATED_IMAGE_ODH_PIPELINE_RUNTIME_BASELINE_CPU_PY312_C9S_IMAGE
                   value: "quay.io/opendatahub/odh-pipeline-runtime-baseline-cpu-py312-c9s@sha256:4da446c00736fe08822fb81413c16799b6ebb4882aef19e2825cc4d1197c1065"
                 - name: RELATED_IMAGE_ODH_MODELEXPRESS_OPERATOR_IMAGE
@@ -1914,7 +1914,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:544e6cb7f2ee142257faa1bc51c0dadc741d2b1cbb5d46b404bd14f5fa726cb9"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:69e421979fc19209192f1cc99ac12a9d47262dd7b37562a20287ff102aa82f37"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1966,7 +1966,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:544e6cb7f2ee142257faa1bc51c0dadc741d2b1cbb5d46b404bd14f5fa726cb9"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:69e421979fc19209192f1cc99ac12a9d47262dd7b37562a20287ff102aa82f37"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2303,8 +2303,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-544e6cb7f2ee142257faa1bc51c0dadc741d2b1cbb5d46b404bd14f5fa726cb9-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:544e6cb7f2ee142257faa1bc51c0dadc741d2b1cbb5d46b404bd14f5fa726cb9"
+  - name: opendatahub-operator-69e421979fc19209192f1cc99ac12a9d47262dd7b37562a20287ff102aa82f37-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:69e421979fc19209192f1cc99ac12a9d47262dd7b37562a20287ff102aa82f37"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:468adce2f8c8c4f42bf3c9ada5ea4cbfd394e9a202d2d7423e3796a0e2316957"
   - name: odh_dashboard_image
@@ -2556,7 +2556,7 @@ spec:
   - name: odh_trustyai_module_operator_image
     image: "quay.io/opendatahub/odh-trustyai-module-operator@sha256:14bd2a57a1c43d32429385552134ba544aa644f2114d636584bbcb8e50c18249"
   - name: odh_mod_arch_notebooks_image
-    image: "quay.io/opendatahub/odh-mod-arch-notebooks@sha256:a34aa65f11247c51ddf400034de2d3d118ecdab7357a1e2f0e5a3ddcfb5da01c"
+    image: "quay.io/opendatahub/odh-mod-arch-notebooks@sha256:9e32c7d2ddddfbf7e664e3db824ca6691875043e19d84f8ea87db9daa16df547"
   - name: odh_pipeline_runtime_baseline_cpu_py312_c9s_image
     image: "quay.io/opendatahub/odh-pipeline-runtime-baseline-cpu-py312-c9s@sha256:4da446c00736fe08822fb81413c16799b6ebb4882aef19e2825cc4d1197c1065"
   - name: odh_modelexpress_operator_image
