@@ -104,10 +104,20 @@ ARG ODH_RHAII_DASHBOARD_GIT_URL=
 ARG ODH_RHAII_DASHBOARD_GIT_COMMIT=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_URL=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT=
+ARG ODH_COLLECTOR_GIT_URL=
+ARG ODH_COLLECTOR_GIT_COMMIT=
+ARG ODH_HISTORY_SERVER_GIT_URL=
+ARG ODH_HISTORY_SERVER_GIT_COMMIT=
 ARG ODH_SYNTHETIC_E2E_GIT_URL=
 ARG ODH_SYNTHETIC_E2E_GIT_COMMIT=
 ARG ODH_WORKBENCH_JUPYTER_UNIVERSAL_CUDA_PY312_GIT_URL=
 ARG ODH_WORKBENCH_JUPYTER_UNIVERSAL_CUDA_PY312_GIT_COMMIT=
+ARG ODH_AI_METERING_SERVICE_GIT_URL=
+ARG ODH_AI_METERING_SERVICE_GIT_COMMIT=
+ARG ODH_DASHBOARD_OPERATOR_E2E_GIT_URL=
+ARG ODH_DASHBOARD_OPERATOR_E2E_GIT_COMMIT=
+ARG ODH_RAY_IMAGE_TESTS_GIT_URL=
+ARG ODH_RAY_IMAGE_TESTS_GIT_COMMIT=
 
 # Core bundle labels.
 LABEL operators.operatorframework.io.bundle.mediatype.v1=registry+v1
@@ -227,10 +237,20 @@ LABEL \
       odh-rhaii-dashboard.git.commit="${ODH_RHAII_DASHBOARD_GIT_COMMIT}" \
       odh-eval-hub-lm-eval.git.url="${ODH_EVAL_HUB_LM_EVAL_GIT_URL}" \
       odh-eval-hub-lm-eval.git.commit="${ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT}" \
+      odh-collector.git.url="${ODH_COLLECTOR_GIT_URL}" \
+      odh-collector.git.commit="${ODH_COLLECTOR_GIT_COMMIT}" \
+      odh-history-server.git.url="${ODH_HISTORY_SERVER_GIT_URL}" \
+      odh-history-server.git.commit="${ODH_HISTORY_SERVER_GIT_COMMIT}" \
       odh-synthetic-e2e.git.url="${ODH_SYNTHETIC_E2E_GIT_URL}" \
       odh-synthetic-e2e.git.commit="${ODH_SYNTHETIC_E2E_GIT_COMMIT}" \
       odh-workbench-jupyter-universal-cuda-py312.git.url="${ODH_WORKBENCH_JUPYTER_UNIVERSAL_CUDA_PY312_GIT_URL}" \
       odh-workbench-jupyter-universal-cuda-py312.git.commit="${ODH_WORKBENCH_JUPYTER_UNIVERSAL_CUDA_PY312_GIT_COMMIT}"
+      odh-ai-metering-service.git.url="${ODH_AI_METERING_SERVICE_GIT_URL}" \
+      odh-ai-metering-service.git.commit="${ODH_AI_METERING_SERVICE_GIT_COMMIT}" \
+      odh-dashboard-operator-e2e.git.url="${ODH_DASHBOARD_OPERATOR_E2E_GIT_URL}" \
+      odh-dashboard-operator-e2e.git.commit="${ODH_DASHBOARD_OPERATOR_E2E_GIT_COMMIT}" \
+      odh-ray-image-tests.git.url="${ODH_RAY_IMAGE_TESTS_GIT_URL}" \
+      odh-ray-image-tests.git.commit="${ODH_RAY_IMAGE_TESTS_GIT_COMMIT}"
 
 LABEL com.redhat.component="odh-operator-bundle" \
       description="odh-operator-bundle" \
