@@ -104,6 +104,8 @@ ARG ODH_RHAII_DASHBOARD_GIT_URL=
 ARG ODH_RHAII_DASHBOARD_GIT_COMMIT=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_URL=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT=
+ARG ODH_HISTORY_SERVER_GIT_URL=
+ARG ODH_HISTORY_SERVER_GIT_COMMIT=
 ARG ODH_SYNTHETIC_E2E_GIT_URL=
 ARG ODH_SYNTHETIC_E2E_GIT_COMMIT=
 ARG ODH_AI_METERING_SERVICE_GIT_URL=
@@ -227,6 +229,8 @@ LABEL \
       odh-rhaii-dashboard.git.commit="${ODH_RHAII_DASHBOARD_GIT_COMMIT}" \
       odh-eval-hub-lm-eval.git.url="${ODH_EVAL_HUB_LM_EVAL_GIT_URL}" \
       odh-eval-hub-lm-eval.git.commit="${ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT}" \
+      odh-history-server.git.url="${ODH_HISTORY_SERVER_GIT_URL}" \
+      odh-history-server.git.commit="${ODH_HISTORY_SERVER_GIT_COMMIT}" \
       odh-synthetic-e2e.git.url="${ODH_SYNTHETIC_E2E_GIT_URL}" \
       odh-synthetic-e2e.git.commit="${ODH_SYNTHETIC_E2E_GIT_COMMIT}" \
       odh-ai-metering-service.git.url="${ODH_AI_METERING_SERVICE_GIT_URL}" \
