@@ -112,6 +112,8 @@ ARG ODH_SYNTHETIC_E2E_GIT_URL=
 ARG ODH_SYNTHETIC_E2E_GIT_COMMIT=
 ARG ODH_AI_METERING_SERVICE_GIT_URL=
 ARG ODH_AI_METERING_SERVICE_GIT_COMMIT=
+ARG ODH_DASHBOARD_OPERATOR_E2E_GIT_URL=
+ARG ODH_DASHBOARD_OPERATOR_E2E_GIT_COMMIT=
 
 # Core bundle labels.
 LABEL operators.operatorframework.io.bundle.mediatype.v1=registry+v1
@@ -238,7 +240,9 @@ LABEL \
       odh-synthetic-e2e.git.url="${ODH_SYNTHETIC_E2E_GIT_URL}" \
       odh-synthetic-e2e.git.commit="${ODH_SYNTHETIC_E2E_GIT_COMMIT}" \
       odh-ai-metering-service.git.url="${ODH_AI_METERING_SERVICE_GIT_URL}" \
-      odh-ai-metering-service.git.commit="${ODH_AI_METERING_SERVICE_GIT_COMMIT}"
+      odh-ai-metering-service.git.commit="${ODH_AI_METERING_SERVICE_GIT_COMMIT}" \
+      odh-dashboard-operator-e2e.git.url="${ODH_DASHBOARD_OPERATOR_E2E_GIT_URL}" \
+      odh-dashboard-operator-e2e.git.commit="${ODH_DASHBOARD_OPERATOR_E2E_GIT_COMMIT}"
 
 LABEL com.redhat.component="odh-operator-bundle" \
       description="odh-operator-bundle" \
