@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:e39e25513c6427bbd11a20cf21d633e129c46b4009e9c4ff719f79e474bf579e"
-    createdAt: "2026-12-09T09:22:03Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:45d32101cd13ae0324c55f8d310a765655d3bfe94f682c4918ca88b3527963c5"
+    createdAt: "2026-12-09T09:27:32Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1525,7 +1525,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_TRUSTYAI_SERVICE_OPERATOR_IMAGE
                   value: "quay.io/opendatahub/trustyai-service-operator@sha256:fc9824b0af177ec87013b4d5542d5baf91c05261ec7a5161b183c199064832e4"
                 - name: RELATED_IMAGE_ODH_KUBERAY_OPERATOR_CONTROLLER_IMAGE
-                  value: "quay.io/opendatahub/kuberay-operator@sha256:a42c91f096d6b9dde1b6696272459358b3bcdb658f54ce63d53bea5f5541a76b"
+                  value: "quay.io/opendatahub/kuberay-operator@sha256:f55699e4d697ffd722a65094251b103c451ce20127766a6346eea99a3227c826"
                 - name: RELATED_IMAGE_ODH_MLMD_GRPC_SERVER_IMAGE
                   value: "quay.io/opendatahub/mlmd-grpc-server@sha256:7a98ba63b03a1b26e331478c3ed8a8b00d55941a0728f592ec1e8f9d200679a0"
                 - name: RELATED_IMAGE_ODH_ML_PIPELINES_API_SERVER_V2_IMAGE
@@ -1906,7 +1906,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:e39e25513c6427bbd11a20cf21d633e129c46b4009e9c4ff719f79e474bf579e"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:45d32101cd13ae0324c55f8d310a765655d3bfe94f682c4918ca88b3527963c5"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1958,7 +1958,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:e39e25513c6427bbd11a20cf21d633e129c46b4009e9c4ff719f79e474bf579e"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:45d32101cd13ae0324c55f8d310a765655d3bfe94f682c4918ca88b3527963c5"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2295,8 +2295,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-e39e25513c6427bbd11a20cf21d633e129c46b4009e9c4ff719f79e474bf579e-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:e39e25513c6427bbd11a20cf21d633e129c46b4009e9c4ff719f79e474bf579e"
+  - name: opendatahub-operator-45d32101cd13ae0324c55f8d310a765655d3bfe94f682c4918ca88b3527963c5-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:45d32101cd13ae0324c55f8d310a765655d3bfe94f682c4918ca88b3527963c5"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:e65a6d34faf1d1ac182247719820fb575fd1bbd2552cb75f8343795ea8d393f4"
   - name: odh_dashboard_image
@@ -2312,7 +2312,7 @@ spec:
   - name: odh_trustyai_service_operator_image
     image: "quay.io/opendatahub/trustyai-service-operator@sha256:fc9824b0af177ec87013b4d5542d5baf91c05261ec7a5161b183c199064832e4"
   - name: odh_kuberay_operator_controller_image
-    image: "quay.io/opendatahub/kuberay-operator@sha256:a42c91f096d6b9dde1b6696272459358b3bcdb658f54ce63d53bea5f5541a76b"
+    image: "quay.io/opendatahub/kuberay-operator@sha256:f55699e4d697ffd722a65094251b103c451ce20127766a6346eea99a3227c826"
   - name: odh_mlmd_grpc_server_image
     image: "quay.io/opendatahub/mlmd-grpc-server@sha256:7a98ba63b03a1b26e331478c3ed8a8b00d55941a0728f592ec1e8f9d200679a0"
   - name: odh_ml_pipelines_api_server_v2_image
