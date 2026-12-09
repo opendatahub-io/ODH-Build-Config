@@ -11,7 +11,7 @@ name: odh-stable
 package: rhods-operator
 schema: olm.channel
 ---
-image: quay.io/opendatahub/opendatahub-operator-bundle@sha256:5213c07d9ae01577e7fa3ed7e6fffd1b56902403dd4d1e1e43d8db4c8b8b96f4
+image: quay.io/opendatahub/opendatahub-operator-bundle@sha256:d038263e512b51a1ed781de9c68791e5d014f03d87abd6809cbf2fa5c0713b26
 name: rhods-operator.3.7.0-ea.1
 package: rhods-operator
 properties:
@@ -199,8 +199,8 @@ properties:
       capabilities: Full Lifecycle
       categories: AI/Machine Learning, Big Data
       certified: "False"
-      containerImage: quay.io/opendatahub/opendatahub-operator@sha256:398f3642d1640e0ccc1777f723e435467556c1a3a9e46758be4270da435ba67e
-      createdAt: "2026-12-09T06:37:50Z"
+      containerImage: quay.io/opendatahub/opendatahub-operator@sha256:c10b4cc4de2e5efd346e7504442b890dd5325ef37db06fe22e1a832fa4256ebc
+      createdAt: "2026-12-09T07:05:44Z"
       description: Operator for deployment and management of Red Hat OpenShift AI
       feast-cronjob-image: registry.redhat.io/openshift4/ose-cli@sha256:bc35a9fc663baf0d6493cc57e89e77a240a36c43cf38fb78d8e61d3b87cf5cc5
       features.operators.openshift.io/cnf: "false"
@@ -782,10 +782,10 @@ relatedImages:
   name: odh_workbenches_controller_image
 - image: quay.io/opendatahub/odh-workbenches-operator@sha256:a0987980c1c2829b576c531a94783fd39f576677ff02b71eddc04b09f3ff0cf6
   name: odh_workbenches_operator_image
-- image: quay.io/opendatahub/opendatahub-operator-bundle@sha256:5213c07d9ae01577e7fa3ed7e6fffd1b56902403dd4d1e1e43d8db4c8b8b96f4
+- image: quay.io/opendatahub/opendatahub-operator-bundle@sha256:d038263e512b51a1ed781de9c68791e5d014f03d87abd6809cbf2fa5c0713b26
   name: ""
-- image: quay.io/opendatahub/opendatahub-operator@sha256:398f3642d1640e0ccc1777f723e435467556c1a3a9e46758be4270da435ba67e
-  name: opendatahub-operator-398f3642d1640e0ccc1777f723e435467556c1a3a9e46758be4270da435ba67e-annotation
+- image: quay.io/opendatahub/opendatahub-operator@sha256:c10b4cc4de2e5efd346e7504442b890dd5325ef37db06fe22e1a832fa4256ebc
+  name: opendatahub-operator-c10b4cc4de2e5efd346e7504442b890dd5325ef37db06fe22e1a832fa4256ebc-annotation
 - image: quay.io/opendatahub/openvino_model_server@sha256:aea6779e5fa366a33e02cf5f8c1937cb4ad5feeb18dae12b0619b2e775168da2
   name: odh_openvino_model_server_image
 - image: quay.io/opendatahub/spark-operator@sha256:2502f30ca285c31de1c19d1633d71e3a365034ae99fb05e557b83d92fdc34c5e
@@ -820,41 +820,47 @@ relatedImages:
   name: ose_prom_label_proxy_image
 - image: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
   name: rhaii_model_opt_cuda_image
-- image: registry.redhat.io/rhaii-fast/vllm-cpu-rhel9@sha256:c5af8896570f0ed54825cdf933642461ef625a760fb3fd1c8be2ec159225ea56
-  name: rhaii_vllm_cpu_image
-- image: registry.redhat.io/rhaii-fast/vllm-cpu-rhel9@sha256:c5af8896570f0ed54825cdf933642461ef625a760fb3fd1c8be2ec159225ea56
-  name: rhaii_vllm_cpu_fast_2_image
-- image: registry.redhat.io/rhaii-fast/vllm-cpu-rhel9@sha256:c5af8896570f0ed54825cdf933642461ef625a760fb3fd1c8be2ec159225ea56
+- image: registry.redhat.io/rhaii/vllm-cpu-pz-rhel9@sha256:f501128481850a44d3226edf59709550b079e6729eef4e293d05b07234dd11c9
+  name: rhaii_vllm_cpu_pz_image
+- image: registry.redhat.io/rhaii/vllm-cpu-pz-rhel9@sha256:f501128481850a44d3226edf59709550b079e6729eef4e293d05b07234dd11c9
+  name: rhaii_vllm_cpu_pz_fast_1_image
+- image: registry.redhat.io/rhaii/vllm-cpu-pz-rhel9@sha256:f501128481850a44d3226edf59709550b079e6729eef4e293d05b07234dd11c9
+  name: rhaii_vllm_cpu_pz_fast_2_image
+- image: registry.redhat.io/rhaii/vllm-cpu-rhel9@sha256:599229f81c2b56aa23c6cff4f5e1e0fbf865f5343fa608ab6ba4ea672041e979
   name: rhaii_vllm_cpu_fast_1_image
-- image: registry.redhat.io/rhaii-fast/vllm-cuda-rhel9@sha256:97c7d6f66f3f0897b3ff10ddd135de930d45bdd116cf41a43e3ad7270029116a
+- image: registry.redhat.io/rhaii/vllm-cpu-rhel9@sha256:599229f81c2b56aa23c6cff4f5e1e0fbf865f5343fa608ab6ba4ea672041e979
+  name: rhaii_vllm_cpu_image
+- image: registry.redhat.io/rhaii/vllm-cpu-rhel9@sha256:599229f81c2b56aa23c6cff4f5e1e0fbf865f5343fa608ab6ba4ea672041e979
+  name: rhaii_vllm_cpu_fast_2_image
+- image: registry.redhat.io/rhaii/vllm-cuda-rhel9@sha256:6685c88319c66c6456afd325bf4e1b97b9582fa3258aee3c9ff8cc9a230f3efa
   name: rhaii_vllm_cuda_fast_2_image
-- image: registry.redhat.io/rhaii-fast/vllm-cuda-rhel9@sha256:97c7d6f66f3f0897b3ff10ddd135de930d45bdd116cf41a43e3ad7270029116a
+- image: registry.redhat.io/rhaii/vllm-cuda-rhel9@sha256:6685c88319c66c6456afd325bf4e1b97b9582fa3258aee3c9ff8cc9a230f3efa
   name: rhaii_vllm_cuda_fast_1_image
-- image: registry.redhat.io/rhaii-fast/vllm-cuda-rhel9@sha256:97c7d6f66f3f0897b3ff10ddd135de930d45bdd116cf41a43e3ad7270029116a
+- image: registry.redhat.io/rhaii/vllm-cuda-rhel9@sha256:6685c88319c66c6456afd325bf4e1b97b9582fa3258aee3c9ff8cc9a230f3efa
   name: rhaii_vllm_cuda_image
-- image: registry.redhat.io/rhaii-fast/vllm-gaudi-rhel9@sha256:8923d04d074d88938861d3bfaff45446da0b3f71ed1531ab93baf4cd1951483a
+- image: registry.redhat.io/rhaii/vllm-gaudi-rhel9@sha256:a73465778f41de016a237f1f813c36367ba47b09a4c35adce50de40762efe185
   name: rhaii_vllm_gaudi_image
-- image: registry.redhat.io/rhaii-fast/vllm-gaudi-rhel9@sha256:8923d04d074d88938861d3bfaff45446da0b3f71ed1531ab93baf4cd1951483a
+- image: registry.redhat.io/rhaii/vllm-gaudi-rhel9@sha256:a73465778f41de016a237f1f813c36367ba47b09a4c35adce50de40762efe185
   name: rhaii_vllm_gaudi_fast_1_image
-- image: registry.redhat.io/rhaii-fast/vllm-gaudi-rhel9@sha256:8923d04d074d88938861d3bfaff45446da0b3f71ed1531ab93baf4cd1951483a
+- image: registry.redhat.io/rhaii/vllm-gaudi-rhel9@sha256:a73465778f41de016a237f1f813c36367ba47b09a4c35adce50de40762efe185
   name: rhaii_vllm_gaudi_fast_2_image
-- image: registry.redhat.io/rhaii-fast/vllm-omni-cuda-rhel9@sha256:11839197136d0d6ffe924929e4e1dcfd2a412963e31e1ec6f560c9ec44e1ba5b
-  name: rhaii_vllm_omni_cuda_image
-- image: registry.redhat.io/rhaii-fast/vllm-omni-cuda-rhel9@sha256:11839197136d0d6ffe924929e4e1dcfd2a412963e31e1ec6f560c9ec44e1ba5b
-  name: rhaii_vllm_omni_cuda_fast_1_image
-- image: registry.redhat.io/rhaii-fast/vllm-omni-cuda-rhel9@sha256:11839197136d0d6ffe924929e4e1dcfd2a412963e31e1ec6f560c9ec44e1ba5b
+- image: registry.redhat.io/rhaii/vllm-omni-cuda-rhel9@sha256:b32f836e898fc16cd90e1d135af9bc39d7495443ccb5ac27ca88329ca558eb47
   name: rhaii_vllm_omni_cuda_fast_2_image
-- image: registry.redhat.io/rhaii-fast/vllm-rocm-rhel9@sha256:a7df0dc09291228dc01202f4ae0323d1d6c4ff0457b79d9668f5040ad034e998
+- image: registry.redhat.io/rhaii/vllm-omni-cuda-rhel9@sha256:b32f836e898fc16cd90e1d135af9bc39d7495443ccb5ac27ca88329ca558eb47
+  name: rhaii_vllm_omni_cuda_fast_1_image
+- image: registry.redhat.io/rhaii/vllm-omni-cuda-rhel9@sha256:b32f836e898fc16cd90e1d135af9bc39d7495443ccb5ac27ca88329ca558eb47
+  name: rhaii_vllm_omni_cuda_image
+- image: registry.redhat.io/rhaii/vllm-rocm-rhel9@sha256:2eb00415beb7198b49a91e5e7e6ce719f10e9678dc02d017672c5276c154c90e
   name: rhaii_vllm_rocm_fast_2_image
-- image: registry.redhat.io/rhaii-fast/vllm-rocm-rhel9@sha256:a7df0dc09291228dc01202f4ae0323d1d6c4ff0457b79d9668f5040ad034e998
+- image: registry.redhat.io/rhaii/vllm-rocm-rhel9@sha256:2eb00415beb7198b49a91e5e7e6ce719f10e9678dc02d017672c5276c154c90e
   name: rhaii_vllm_rocm_fast_1_image
-- image: registry.redhat.io/rhaii-fast/vllm-rocm-rhel9@sha256:a7df0dc09291228dc01202f4ae0323d1d6c4ff0457b79d9668f5040ad034e998
+- image: registry.redhat.io/rhaii/vllm-rocm-rhel9@sha256:2eb00415beb7198b49a91e5e7e6ce719f10e9678dc02d017672c5276c154c90e
   name: rhaii_vllm_rocm_image
-- image: registry.redhat.io/rhaii-fast/vllm-spyre-rhel9@sha256:d8789e9c4aee0c2d007607f08f2e65ef4bdcae57fade9b7aa90791f9a1c1b851
-  name: rhaii_vllm_spyre_image
-- image: registry.redhat.io/rhaii-fast/vllm-spyre-rhel9@sha256:d8789e9c4aee0c2d007607f08f2e65ef4bdcae57fade9b7aa90791f9a1c1b851
+- image: registry.redhat.io/rhaii/vllm-spyre-rhel9@sha256:ac90918654a12a94cfc521532c0024804d41176f1c4a2eb1dd264a683de3adac
   name: rhaii_vllm_spyre_fast_1_image
-- image: registry.redhat.io/rhaii-fast/vllm-spyre-rhel9@sha256:d8789e9c4aee0c2d007607f08f2e65ef4bdcae57fade9b7aa90791f9a1c1b851
+- image: registry.redhat.io/rhaii/vllm-spyre-rhel9@sha256:ac90918654a12a94cfc521532c0024804d41176f1c4a2eb1dd264a683de3adac
+  name: rhaii_vllm_spyre_image
+- image: registry.redhat.io/rhaii/vllm-spyre-rhel9@sha256:ac90918654a12a94cfc521532c0024804d41176f1c4a2eb1dd264a683de3adac
   name: rhaii_vllm_spyre_fast_2_image
 - image: registry.redhat.io/rhel9/mariadb-105@sha256:e1a32e8e475d579b45ec8f41478123172868d4d3b7edb6473b09fd51812c179b
   name: dsp_mariadb_image
@@ -862,12 +868,6 @@ relatedImages:
   name: postgresql_16_image
 - image: registry.redhat.io/rhelai1/instructlab-nvidia-rhel9@sha256:e6e68c4cbab408b87ae76dda7590b1855e499c83f48306c0390c843b9acc1e1a
   name: dsp_instructlab_nvidia_image
-- image: registry.redhat.io/rhoai/odh-vllm-cpu-rhel9@sha256:d5a0acf592967aded878428f9c0c91e67a402a3a68c4baeb14b69305e4d7e71c
-  name: rhaii_vllm_cpu_pz_fast_1_image
-- image: registry.redhat.io/rhoai/odh-vllm-cpu-rhel9@sha256:d5a0acf592967aded878428f9c0c91e67a402a3a68c4baeb14b69305e4d7e71c
-  name: rhaii_vllm_cpu_pz_image
-- image: registry.redhat.io/rhoai/odh-vllm-cpu-rhel9@sha256:d5a0acf592967aded878428f9c0c91e67a402a3a68c4baeb14b69305e4d7e71c
-  name: rhaii_vllm_cpu_pz_fast_2_image
 - image: registry.redhat.io/ubi9/nginx-126@sha256:caf863c73852077d0e0f4c666ed0831b1893bb7ab333015fd35b87a98de43519
   name: nginx_126_image
 - image: registry.redhat.io/ubi9/python-312@sha256:0abad955c2c2e4575dc8987d76b8c49a7dd8e0679063e3118dab03c54528232f
