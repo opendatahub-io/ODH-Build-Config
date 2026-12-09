@@ -104,6 +104,8 @@ ARG ODH_RHAII_DASHBOARD_GIT_URL=
 ARG ODH_RHAII_DASHBOARD_GIT_COMMIT=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_URL=
 ARG ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT=
+ARG ODH_EVAL_HUB_PROMPTFOO_GIT_URL=
+ARG ODH_EVAL_HUB_PROMPTFOO_GIT_COMMIT=
 ARG ODH_COLLECTOR_GIT_URL=
 ARG ODH_COLLECTOR_GIT_COMMIT=
 ARG ODH_HISTORY_SERVER_GIT_URL=
@@ -235,6 +237,8 @@ LABEL \
       odh-rhaii-dashboard.git.commit="${ODH_RHAII_DASHBOARD_GIT_COMMIT}" \
       odh-eval-hub-lm-eval.git.url="${ODH_EVAL_HUB_LM_EVAL_GIT_URL}" \
       odh-eval-hub-lm-eval.git.commit="${ODH_EVAL_HUB_LM_EVAL_GIT_COMMIT}" \
+      odh-eval-hub-promptfoo.git.url="${ODH_EVAL_HUB_PROMPTFOO_GIT_URL}" \
+      odh-eval-hub-promptfoo.git.commit="${ODH_EVAL_HUB_PROMPTFOO_GIT_COMMIT}" \
       odh-collector.git.url="${ODH_COLLECTOR_GIT_URL}" \
       odh-collector.git.commit="${ODH_COLLECTOR_GIT_COMMIT}" \
       odh-history-server.git.url="${ODH_HISTORY_SERVER_GIT_URL}" \
