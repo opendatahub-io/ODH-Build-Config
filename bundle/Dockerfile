@@ -248,7 +248,7 @@ LABEL \
       odh-synthetic-e2e.git.url="${ODH_SYNTHETIC_E2E_GIT_URL}" \
       odh-synthetic-e2e.git.commit="${ODH_SYNTHETIC_E2E_GIT_COMMIT}" \
       odh-workbench-jupyter-universal-cuda-py312.git.url="${ODH_WORKBENCH_JUPYTER_UNIVERSAL_CUDA_PY312_GIT_URL}" \
-      odh-workbench-jupyter-universal-cuda-py312.git.commit="${ODH_WORKBENCH_JUPYTER_UNIVERSAL_CUDA_PY312_GIT_COMMIT}"
+      odh-workbench-jupyter-universal-cuda-py312.git.commit="${ODH_WORKBENCH_JUPYTER_UNIVERSAL_CUDA_PY312_GIT_COMMIT}" \
       odh-ai-metering-service.git.url="${ODH_AI_METERING_SERVICE_GIT_URL}" \
       odh-ai-metering-service.git.commit="${ODH_AI_METERING_SERVICE_GIT_COMMIT}" \
       odh-dashboard-operator-e2e.git.url="${ODH_DASHBOARD_OPERATOR_E2E_GIT_URL}" \
