@@ -11,7 +11,7 @@ name: odh-stable
 package: rhods-operator
 schema: olm.channel
 ---
-image: quay.io/opendatahub/opendatahub-operator-bundle@sha256:746e5945b88aa307437ef3d547b28e1b38e411f47aeb3964ad8ad1242caba2ce
+image: quay.io/opendatahub/opendatahub-operator-bundle@sha256:e8b84287c8dd383ae4e97643f7d4f7d3e78039e125b46001c01a02c7e1533bb6
 name: rhods-operator.3.7.0-ea.1
 package: rhods-operator
 properties:
@@ -199,8 +199,8 @@ properties:
       capabilities: Full Lifecycle
       categories: AI/Machine Learning, Big Data
       certified: "False"
-      containerImage: quay.io/opendatahub/opendatahub-operator@sha256:d1336c411c74c3bf868961df5d529a0bae5a02ab145b46ad137a0388445a9226
-      createdAt: "2026-12-10T16:58:40Z"
+      containerImage: quay.io/opendatahub/opendatahub-operator@sha256:22be914705bd874477b3dfbc231080c5540b473c1b5327e4668ce6ccb6481bec
+      createdAt: "2026-12-10T17:48:13Z"
       description: Operator for deployment and management of Red Hat OpenShift AI
       feast-cronjob-image: registry.redhat.io/openshift4/ose-cli@sha256:bc35a9fc663baf0d6493cc57e89e77a240a36c43cf38fb78d8e61d3b87cf5cc5
       features.operators.openshift.io/cnf: "false"
@@ -564,7 +564,7 @@ relatedImages:
   name: odh_dashboard_operator_e2e_image
 - image: quay.io/opendatahub/odh-dashboard-operator@sha256:616cdf55f15a7910170f9f2fb629e79821fc42bef8b5b070bd6e254ae68326dd
   name: odh_dashboard_operator_image
-- image: quay.io/opendatahub/odh-dashboard@sha256:a175b13d064caa6f07f6140c553364f94076b91c527c172391facba952ef8791
+- image: quay.io/opendatahub/odh-dashboard@sha256:44f37e79e2e64d95e5d45533dec28835d0c477b2e3d7e96b87944e8504562a14
   name: odh_dashboard_image
 - image: quay.io/opendatahub/odh-data-connect-hub-controller@sha256:121358dcbcaea40e0784ede4dc315f1d50e9df0cc3ae8135fb10cf9ce9723fee
   name: odh_data_connect_hub_controller_image
@@ -648,7 +648,7 @@ relatedImages:
   name: odh_mod_arch_data_registry_image
 - image: quay.io/opendatahub/odh-mod-arch-eval-hub@sha256:a6a1a38a5e5631ec809857733de66ef89fe6322d414a5868157ac47be0854fa8
   name: odh_mod_arch_eval_hub_image
-- image: quay.io/opendatahub/odh-mod-arch-gen-ai@sha256:447cf7c743fc0cdb9d70f5be1bb5fd8b9aa1d827767ecb9db8eec9ac964f5a20
+- image: quay.io/opendatahub/odh-mod-arch-gen-ai@sha256:2eb87b5ba808e1ab9a6db75d3266836ac18bd48fa8f9f30e4051e2e8b0ee2331
   name: odh_mod_arch_gen_ai_image
 - image: quay.io/opendatahub/odh-mod-arch-mlflow@sha256:2c09ff43afa47293468c7cdfac999f5c071abd271b55907851b37a5930faade6
   name: odh_mod_arch_mlflow_image
@@ -656,13 +656,13 @@ relatedImages:
   name: odh_mod_arch_model_registry_image
 - image: quay.io/opendatahub/odh-mod-arch-notebooks@sha256:518af5e41b3cc1b9d01c1fb053129813dab37bb64a9f872f944e0602f8b511e5
   name: odh_mod_arch_notebooks_image
-- image: quay.io/opendatahub/odh-model-controller@sha256:209d7c29493692fa883317b10fe92ab33023077b13e9cd4dab3732c3bf4e788d
+- image: quay.io/opendatahub/odh-model-controller@sha256:5d087f114bcbe03f4ebc8123bdd6db136796a4949c629ca0a8c6039901ba2cc5
   name: odh_model_controller_image
 - image: quay.io/opendatahub/odh-model-metadata-collection@sha256:42939ae62c6f37b95b2a9fc157c93ad727909153fdc3e5fe696d6388aa6ebcc6
   name: odh_model_performance_data_image
 - image: quay.io/opendatahub/odh-model-metadata-collection@sha256:42939ae62c6f37b95b2a9fc157c93ad727909153fdc3e5fe696d6388aa6ebcc6
   name: odh_model_metadata_collection_image
-- image: quay.io/opendatahub/odh-model-serving-api@sha256:72607527ccdbb8a5bc65b8d867fee68ab0c3e1dfbe371f37ada5b29c18a23ead
+- image: quay.io/opendatahub/odh-model-serving-api@sha256:771951033e70c6b9b13081fc5a50a1d29a6bd02a31cb5627d4920fed6bc4b4ee
   name: odh_model_serving_api_image
 - image: quay.io/opendatahub/odh-modelexpress-operator@sha256:a215ec54d7f6d00be79183dd583de1ee308e0bcc7879e5ccbe670bd5a9411aac
   name: odh_modelexpress_operator_image
@@ -676,9 +676,9 @@ relatedImages:
   name: odh_observability_image
 - image: quay.io/opendatahub/odh-ogx-core@sha256:efd9744389869a6d84254637c74445e45a54f60dfbc9f68f9911ac6d19fd8930
   name: odh_ogx_core_image
-- image: quay.io/opendatahub/odh-ogx-k8s-operator@sha256:88e5ef051b1e9d90dca15bc05b6a7f9c0a57795cf6405b60dab894073df541f7
+- image: quay.io/opendatahub/odh-ogx-k8s-operator@sha256:56921bf6ff30bc86fd0f2a231c4df4822c4a6a967140b34ab62f1adf3eeb2f6f
   name: odh_ogx_k8s_operator_image
-- image: quay.io/opendatahub/odh-ogx-module-operator@sha256:4ef960d336d651f0084775d0c612c00b4dc11b9fd6fb6ac7accae653b1ab38bf
+- image: quay.io/opendatahub/odh-ogx-module-operator@sha256:c58b022b3eefb0ecf09c4aff22c97c51579980fb9ae24c45a4dd7a7749c833cb
   name: odh_ogx_module_operator_image
 - image: quay.io/opendatahub/odh-openshell-cli@sha256:9c698126e8ddcc1182d2b8c6768c0a76d93756445287decc03d4e0f162128aa1
   name: odh_openshell_cli_image
@@ -718,7 +718,7 @@ relatedImages:
   name: odh_ray_module_operator_image
 - image: quay.io/opendatahub/odh-rhaii-cluster-validator@sha256:30f64c9b13364d7ce5113fb8d5b809f2316f04c63c0b11f8a020910c327132f3
   name: odh_rhaii_cluster_validator_image
-- image: quay.io/opendatahub/odh-rhaii-dashboard@sha256:19c130a398b58125d25d0651390e2a47f021345f00a4dbebafdc9c58057ab49e
+- image: quay.io/opendatahub/odh-rhaii-dashboard@sha256:566bec6693bf742dd605427aef3c4723a9b0bc1d30ffc1d867ff4a902bdb8d2e
   name: odh_rhaii_dashboard_image
 - image: quay.io/opendatahub/odh-rhaii-validator-tools@sha256:6dff5af7336a40dcf45cd4d9de265c11158c5adfcecc878544567a41b056c3b0
   name: odh_rhaii_validator_tools_image
@@ -772,7 +772,7 @@ relatedImages:
   name: odh_workbench_jupyter_baseline_cpu_py312_c9s_image
 - image: quay.io/opendatahub/odh-workbench-jupyter-datascience-cpu-py312-ubi9@sha256:10618ee17236bd6918357feae3275d27e816202b1f293cebf0ca23418f293a8d
   name: odh_workbench_jupyter_datascience_cpu_py312_image
-- image: quay.io/opendatahub/odh-workbench-jupyter-minimal-cpu-py312-ubi9@sha256:a592b20e8735748a17d4f5cb7b11a99a0dfd0512823db577215f05daefb1f32d
+- image: quay.io/opendatahub/odh-workbench-jupyter-minimal-cpu-py312-ubi9@sha256:9c233393ced0f4e224e6d010c0acd82a07515808c98e534c72c8e26487d9697c
   name: odh_workbench_jupyter_minimal_cpu_py312_image
 - image: quay.io/opendatahub/odh-workbench-jupyter-minimal-cuda-py312-ubi9@sha256:f2269ba016410f0b72e5ddc6e132b10e2ebd356062ef498086b15a131d743775
   name: odh_workbench_jupyter_minimal_cuda_py312_image
@@ -784,9 +784,9 @@ relatedImages:
   name: odh_workbench_jupyter_pytorch_llmcompressor_cuda_py312_image
 - image: quay.io/opendatahub/odh-workbench-jupyter-tensorflow-cuda-py312-ubi9@sha256:ad4d9380371df19d3e66889c4e107ca36659ff684714ecc694120ea3927584ba
   name: odh_workbench_jupyter_tensorflow_cuda_py312_image
-- image: quay.io/opendatahub/odh-workbench-jupyter-universal-cpu-py312-c9s@sha256:e905a96010e9c403323f559969f520447f3048b7e1cbaa7826c6f48440e654b8
+- image: quay.io/opendatahub/odh-workbench-jupyter-universal-cpu-py312-c9s@sha256:5c61401be7b2cdd4259b15205e77796104e1ac8fe4806dbddb2f97614eb5347e
   name: odh_workbench_jupyter_universal_cpu_py312_image
-- image: quay.io/opendatahub/odh-workbench-jupyter-universal-cpu-py312-c9s@sha256:e905a96010e9c403323f559969f520447f3048b7e1cbaa7826c6f48440e654b8
+- image: quay.io/opendatahub/odh-workbench-jupyter-universal-cpu-py312-c9s@sha256:5c61401be7b2cdd4259b15205e77796104e1ac8fe4806dbddb2f97614eb5347e
   name: odh_workbench_jupyter_universal_cpu_py312_c9s_image
 - image: quay.io/opendatahub/odh-workbench-jupyter-universal-cuda-py312@sha256:8cf8d7ffe8029a62c2615a6e89286a207d6c1943dd235d6513172009b6d180e3
   name: odh_workbench_jupyter_universal_cuda_py312_image
@@ -794,10 +794,10 @@ relatedImages:
   name: odh_workbenches_controller_image
 - image: quay.io/opendatahub/odh-workbenches-operator@sha256:babe8de61733db7a6936fd32c7b9333f649aa53c8ca55d679f5077d091e4dc00
   name: odh_workbenches_operator_image
-- image: quay.io/opendatahub/opendatahub-operator-bundle@sha256:746e5945b88aa307437ef3d547b28e1b38e411f47aeb3964ad8ad1242caba2ce
+- image: quay.io/opendatahub/opendatahub-operator-bundle@sha256:e8b84287c8dd383ae4e97643f7d4f7d3e78039e125b46001c01a02c7e1533bb6
   name: ""
-- image: quay.io/opendatahub/opendatahub-operator@sha256:d1336c411c74c3bf868961df5d529a0bae5a02ab145b46ad137a0388445a9226
-  name: opendatahub-operator-d1336c411c74c3bf868961df5d529a0bae5a02ab145b46ad137a0388445a9226-annotation
+- image: quay.io/opendatahub/opendatahub-operator@sha256:22be914705bd874477b3dfbc231080c5540b473c1b5327e4668ce6ccb6481bec
+  name: opendatahub-operator-22be914705bd874477b3dfbc231080c5540b473c1b5327e4668ce6ccb6481bec-annotation
 - image: quay.io/opendatahub/openvino_model_server@sha256:aea6779e5fa366a33e02cf5f8c1937cb4ad5feeb18dae12b0619b2e775168da2
   name: odh_openvino_model_server_image
 - image: quay.io/opendatahub/spark-operator@sha256:2502f30ca285c31de1c19d1633d71e3a365034ae99fb05e557b83d92fdc34c5e
