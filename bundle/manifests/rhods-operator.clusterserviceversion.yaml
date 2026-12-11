@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:1ec1ddaa00c758a4f10759537665986210dac9ddab44dbbe1c74c54bb99128ad"
-    createdAt: "2026-12-11T02:40:09Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:3fd05aad4621c6cccde83d9a804f158e39d6e403a3bf96c9aabb9473b69d7cb4"
+    createdAt: "2026-12-11T02:50:25Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1571,9 +1571,9 @@ spec:
                 - name: RELATED_IMAGE_ODH_PIPELINE_RUNTIME_MINIMAL_CPU_PY312_IMAGE
                   value: "quay.io/opendatahub/odh-pipeline-runtime-minimal-cpu-py312-ubi9@sha256:299e77a46a4056dc057dd87317a2c8ec22769f51980baa4f70fa35afada8c50f"
                 - name: RELATED_IMAGE_ODH_PIPELINE_RUNTIME_PYTORCH_CUDA_PY312_IMAGE
-                  value: "quay.io/opendatahub/odh-pipeline-runtime-pytorch-cuda-py312-ubi9@sha256:81f3b6c95c9ea701bd1784f10a2d804788cef0eb81e9102510cd9f6c2c480c1f"
+                  value: "quay.io/opendatahub/odh-pipeline-runtime-pytorch-cuda-py312-ubi9@sha256:89e23d1cd9d2247d7c4b9a25b5d56ea1650f93a60ab553d333406962afdd5200"
                 - name: RELATED_IMAGE_ODH_PIPELINE_RUNTIME_TENSORFLOW_CUDA_PY312_IMAGE
-                  value: "quay.io/opendatahub/odh-pipeline-runtime-tensorflow-cuda-py312-ubi9@sha256:841574d2ce186084bd73da4ccd1154f3163bcce92d93ecf080b61b174202911b"
+                  value: "quay.io/opendatahub/odh-pipeline-runtime-tensorflow-cuda-py312-ubi9@sha256:e8314875895ab1a484293b96d4d67ef247d6510eef1363bc038d52f26392b4b6"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_CODESERVER_DATASCIENCE_CPU_PY312_IMAGE
                   value: "quay.io/opendatahub/odh-workbench-codeserver-datascience-cpu-py312-ubi9@sha256:7ce6bd90c57ae76f30dad7a8caeb6debcea82340e9352d6f689737451a0e29ce"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_DATASCIENCE_CPU_PY312_IMAGE
@@ -1583,7 +1583,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_MINIMAL_CUDA_PY312_IMAGE
                   value: "quay.io/opendatahub/odh-workbench-jupyter-minimal-cuda-py312-ubi9@sha256:c07bc97b3083ed2fa4a43ea7645797284e7af1642a6e64ac649c9d5a976e301a"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_MINIMAL_ROCM_PY312_IMAGE
-                  value: "quay.io/opendatahub/odh-workbench-jupyter-minimal-rocm-py312-ubi9@sha256:72d3a8607298e1f0d005d042e0c418fa8fe7c2c9f1b11f0fa3699419c6e2f19f"
+                  value: "quay.io/opendatahub/odh-workbench-jupyter-minimal-rocm-py312-ubi9@sha256:fc21c7a0e7cab183411766e77504a14d1b7ad9c4ade73f66ae7f7ede73f5e1be"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_PYTORCH_CUDA_PY312_IMAGE
                   value: "quay.io/opendatahub/odh-workbench-jupyter-pytorch-cuda-py312-ubi9@sha256:6d9f38a6fc9ccc7a271422ac094fea9e0f5b336808f4758a9de55b1863950245"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_TENSORFLOW_CUDA_PY312_IMAGE
@@ -1918,7 +1918,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:1ec1ddaa00c758a4f10759537665986210dac9ddab44dbbe1c74c54bb99128ad"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:3fd05aad4621c6cccde83d9a804f158e39d6e403a3bf96c9aabb9473b69d7cb4"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1970,7 +1970,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:1ec1ddaa00c758a4f10759537665986210dac9ddab44dbbe1c74c54bb99128ad"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:3fd05aad4621c6cccde83d9a804f158e39d6e403a3bf96c9aabb9473b69d7cb4"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2307,8 +2307,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-1ec1ddaa00c758a4f10759537665986210dac9ddab44dbbe1c74c54bb99128ad-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:1ec1ddaa00c758a4f10759537665986210dac9ddab44dbbe1c74c54bb99128ad"
+  - name: opendatahub-operator-3fd05aad4621c6cccde83d9a804f158e39d6e403a3bf96c9aabb9473b69d7cb4-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:3fd05aad4621c6cccde83d9a804f158e39d6e403a3bf96c9aabb9473b69d7cb4"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:468adce2f8c8c4f42bf3c9ada5ea4cbfd394e9a202d2d7423e3796a0e2316957"
   - name: odh_dashboard_image
@@ -2370,9 +2370,9 @@ spec:
   - name: odh_pipeline_runtime_minimal_cpu_py312_image
     image: "quay.io/opendatahub/odh-pipeline-runtime-minimal-cpu-py312-ubi9@sha256:299e77a46a4056dc057dd87317a2c8ec22769f51980baa4f70fa35afada8c50f"
   - name: odh_pipeline_runtime_pytorch_cuda_py312_image
-    image: "quay.io/opendatahub/odh-pipeline-runtime-pytorch-cuda-py312-ubi9@sha256:81f3b6c95c9ea701bd1784f10a2d804788cef0eb81e9102510cd9f6c2c480c1f"
+    image: "quay.io/opendatahub/odh-pipeline-runtime-pytorch-cuda-py312-ubi9@sha256:89e23d1cd9d2247d7c4b9a25b5d56ea1650f93a60ab553d333406962afdd5200"
   - name: odh_pipeline_runtime_tensorflow_cuda_py312_image
-    image: "quay.io/opendatahub/odh-pipeline-runtime-tensorflow-cuda-py312-ubi9@sha256:841574d2ce186084bd73da4ccd1154f3163bcce92d93ecf080b61b174202911b"
+    image: "quay.io/opendatahub/odh-pipeline-runtime-tensorflow-cuda-py312-ubi9@sha256:e8314875895ab1a484293b96d4d67ef247d6510eef1363bc038d52f26392b4b6"
   - name: odh_workbench_codeserver_datascience_cpu_py312_image
     image: "quay.io/opendatahub/odh-workbench-codeserver-datascience-cpu-py312-ubi9@sha256:7ce6bd90c57ae76f30dad7a8caeb6debcea82340e9352d6f689737451a0e29ce"
   - name: odh_workbench_jupyter_datascience_cpu_py312_image
@@ -2382,7 +2382,7 @@ spec:
   - name: odh_workbench_jupyter_minimal_cuda_py312_image
     image: "quay.io/opendatahub/odh-workbench-jupyter-minimal-cuda-py312-ubi9@sha256:c07bc97b3083ed2fa4a43ea7645797284e7af1642a6e64ac649c9d5a976e301a"
   - name: odh_workbench_jupyter_minimal_rocm_py312_image
-    image: "quay.io/opendatahub/odh-workbench-jupyter-minimal-rocm-py312-ubi9@sha256:72d3a8607298e1f0d005d042e0c418fa8fe7c2c9f1b11f0fa3699419c6e2f19f"
+    image: "quay.io/opendatahub/odh-workbench-jupyter-minimal-rocm-py312-ubi9@sha256:fc21c7a0e7cab183411766e77504a14d1b7ad9c4ade73f66ae7f7ede73f5e1be"
   - name: odh_workbench_jupyter_pytorch_cuda_py312_image
     image: "quay.io/opendatahub/odh-workbench-jupyter-pytorch-cuda-py312-ubi9@sha256:6d9f38a6fc9ccc7a271422ac094fea9e0f5b336808f4758a9de55b1863950245"
   - name: odh_workbench_jupyter_tensorflow_cuda_py312_image
