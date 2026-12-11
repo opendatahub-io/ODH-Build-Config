@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:d404c100b93fd57d63d0ea296978565b75032dccea57bf1c134210924d1d8062"
-    createdAt: "2026-12-11T16:53:50Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:0017d426f039748d1058d827be0541eb8f1dd69567c5bc3b662deaa91c3fd8da"
+    createdAt: "2026-12-11T16:59:51Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1513,7 +1513,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_KF_NOTEBOOK_CONTROLLER_IMAGE
                   value: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:eb943a32e5afa91a5ffcfd2ce910ed8fd631a8a54463897c6dd1fb65efe66944"
                 - name: RELATED_IMAGE_ODH_DASHBOARD_IMAGE
-                  value: "quay.io/opendatahub/odh-dashboard@sha256:cdc47e6f8e75a9add13d7b311397959d8d4eecfff00201327270d0e1abdb9be3"
+                  value: "quay.io/opendatahub/odh-dashboard@sha256:ba6b7b503fb66ef8a9c7130dfd5d209683ea8da343c4716ff99ebc00479a81ab"
                 - name: RELATED_IMAGE_ODH_NOTEBOOK_CONTROLLER_IMAGE
                   value: "quay.io/opendatahub/odh-notebook-controller@sha256:277f534d115cc5dfd6f8390f7e62c3e7e24e38c4f657057dbec52f13a531108d"
                 - name: RELATED_IMAGE_ODH_DATA_SCIENCE_PIPELINES_OPERATOR_CONTROLLER_IMAGE
@@ -1823,7 +1823,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_MOD_ARCH_AI_SAFETY_IMAGE
                   value: "quay.io/opendatahub/odh-mod-arch-ai-safety@sha256:05ee67f43d414ac5509c1dbc84956220e7764ded7ca4f5d0f2e36a1d91bd7378"
                 - name: RELATED_IMAGE_ODH_RHAII_DASHBOARD_IMAGE
-                  value: "quay.io/opendatahub/odh-rhaii-dashboard@sha256:6a1b3469d99d4edb6429fc0f03b1e05fd3851ab1fd18673443c7e29514f99b24"
+                  value: "quay.io/opendatahub/odh-rhaii-dashboard@sha256:8971a1d1beccb4f869ba692c88a3eae02a1130cb629cbb5409f7755029080c3d"
                 - name: RELATED_IMAGE_ODH_EVAL_HUB_LM_EVAL_IMAGE
                   value: "quay.io/opendatahub/odh-eval-hub-lm-eval@sha256:ec42d39c896ab626e337f3c038b077fc9a18b02ff09abd719101d5e6be631938"
                 - name: RELATED_IMAGE_ODH_EVAL_HUB_PROMPTFOO_IMAGE
@@ -1918,7 +1918,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:d404c100b93fd57d63d0ea296978565b75032dccea57bf1c134210924d1d8062"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:0017d426f039748d1058d827be0541eb8f1dd69567c5bc3b662deaa91c3fd8da"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1970,7 +1970,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:d404c100b93fd57d63d0ea296978565b75032dccea57bf1c134210924d1d8062"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:0017d426f039748d1058d827be0541eb8f1dd69567c5bc3b662deaa91c3fd8da"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2307,12 +2307,12 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-d404c100b93fd57d63d0ea296978565b75032dccea57bf1c134210924d1d8062-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:d404c100b93fd57d63d0ea296978565b75032dccea57bf1c134210924d1d8062"
+  - name: opendatahub-operator-0017d426f039748d1058d827be0541eb8f1dd69567c5bc3b662deaa91c3fd8da-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:0017d426f039748d1058d827be0541eb8f1dd69567c5bc3b662deaa91c3fd8da"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:eb943a32e5afa91a5ffcfd2ce910ed8fd631a8a54463897c6dd1fb65efe66944"
   - name: odh_dashboard_image
-    image: "quay.io/opendatahub/odh-dashboard@sha256:cdc47e6f8e75a9add13d7b311397959d8d4eecfff00201327270d0e1abdb9be3"
+    image: "quay.io/opendatahub/odh-dashboard@sha256:ba6b7b503fb66ef8a9c7130dfd5d209683ea8da343c4716ff99ebc00479a81ab"
   - name: odh_notebook_controller_image
     image: "quay.io/opendatahub/odh-notebook-controller@sha256:277f534d115cc5dfd6f8390f7e62c3e7e24e38c4f657057dbec52f13a531108d"
   - name: odh_data_science_pipelines_operator_controller_image
@@ -2622,7 +2622,7 @@ spec:
   - name: odh_mod_arch_ai_safety_image
     image: "quay.io/opendatahub/odh-mod-arch-ai-safety@sha256:05ee67f43d414ac5509c1dbc84956220e7764ded7ca4f5d0f2e36a1d91bd7378"
   - name: odh_rhaii_dashboard_image
-    image: "quay.io/opendatahub/odh-rhaii-dashboard@sha256:6a1b3469d99d4edb6429fc0f03b1e05fd3851ab1fd18673443c7e29514f99b24"
+    image: "quay.io/opendatahub/odh-rhaii-dashboard@sha256:8971a1d1beccb4f869ba692c88a3eae02a1130cb629cbb5409f7755029080c3d"
   - name: odh_eval_hub_lm_eval_image
     image: "quay.io/opendatahub/odh-eval-hub-lm-eval@sha256:ec42d39c896ab626e337f3c038b077fc9a18b02ff09abd719101d5e6be631938"
   - name: odh_eval_hub_promptfoo_image
