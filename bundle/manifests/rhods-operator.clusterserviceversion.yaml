@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:516f45e4b092a484753d18d60d50a068ec97e4877d11c04a343467e2519d21fd"
-    createdAt: "2026-12-12T06:00:48Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:3832b12b741b6fce9f7cdfa1cd4fdab65830d9723f149c4669fe54ea6d86be0a"
+    createdAt: "2026-12-12T06:42:41Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1711,7 +1711,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_AUTHBRIDGE_PROXY_IMAGE
                   value: "quay.io/opendatahub/odh-authbridge-proxy@sha256:315486763a88668daab872fe5ec3d0f228ab21cc310190622d6ece0043927d28"
                 - name: RELATED_IMAGE_ODH_WORKBENCHES_OPERATOR_IMAGE
-                  value: "quay.io/opendatahub/odh-workbenches-operator@sha256:34024e9d84adc2c17e9c2c7dbbc2ec8acfd58e3e349577d65885937595c01c19"
+                  value: "quay.io/opendatahub/odh-workbenches-operator@sha256:ed4bff7497388be0b6ce6434dc8c14b8f11609a4a04f68d4d9e85ebbf9863d80"
                 - name: RELATED_IMAGE_ODH_WORKBENCHES_CONTROLLER_IMAGE
                   value: "quay.io/opendatahub/odh-workbenches-controller@sha256:e4639b4ffee36ac2f69f9e59c3ae3e2711fd8ae7b8a9b53112f469630435a924"
                 - name: RELATED_IMAGE_ODH_LLM_D_ROUTER_ENDPOINT_PICKER_IMAGE
@@ -1918,7 +1918,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:516f45e4b092a484753d18d60d50a068ec97e4877d11c04a343467e2519d21fd"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:3832b12b741b6fce9f7cdfa1cd4fdab65830d9723f149c4669fe54ea6d86be0a"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1970,7 +1970,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:516f45e4b092a484753d18d60d50a068ec97e4877d11c04a343467e2519d21fd"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:3832b12b741b6fce9f7cdfa1cd4fdab65830d9723f149c4669fe54ea6d86be0a"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2307,8 +2307,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-516f45e4b092a484753d18d60d50a068ec97e4877d11c04a343467e2519d21fd-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:516f45e4b092a484753d18d60d50a068ec97e4877d11c04a343467e2519d21fd"
+  - name: opendatahub-operator-3832b12b741b6fce9f7cdfa1cd4fdab65830d9723f149c4669fe54ea6d86be0a-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:3832b12b741b6fce9f7cdfa1cd4fdab65830d9723f149c4669fe54ea6d86be0a"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:eb943a32e5afa91a5ffcfd2ce910ed8fd631a8a54463897c6dd1fb65efe66944"
   - name: odh_dashboard_image
@@ -2510,7 +2510,7 @@ spec:
   - name: odh_authbridge_proxy_image
     image: "quay.io/opendatahub/odh-authbridge-proxy@sha256:315486763a88668daab872fe5ec3d0f228ab21cc310190622d6ece0043927d28"
   - name: odh_workbenches_operator_image
-    image: "quay.io/opendatahub/odh-workbenches-operator@sha256:34024e9d84adc2c17e9c2c7dbbc2ec8acfd58e3e349577d65885937595c01c19"
+    image: "quay.io/opendatahub/odh-workbenches-operator@sha256:ed4bff7497388be0b6ce6434dc8c14b8f11609a4a04f68d4d9e85ebbf9863d80"
   - name: odh_workbenches_controller_image
     image: "quay.io/opendatahub/odh-workbenches-controller@sha256:e4639b4ffee36ac2f69f9e59c3ae3e2711fd8ae7b8a9b53112f469630435a924"
   - name: odh_llm_d_router_endpoint_picker_image
