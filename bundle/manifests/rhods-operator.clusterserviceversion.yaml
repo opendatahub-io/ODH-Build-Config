@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:44289be3bad3df7dc715bd338ba4dc0e358b4d89e4027738d7159e41071ae88c"
-    createdAt: "2026-12-12T18:06:49Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:b4733a0ab356ed0d0def8203c9e45a2449c8ee7ee97968d741fb1c19f71bfa1a"
+    createdAt: "2026-12-13T02:42:08Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1579,7 +1579,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_DATASCIENCE_CPU_PY312_IMAGE
                   value: "quay.io/opendatahub/odh-workbench-jupyter-datascience-cpu-py312-ubi9@sha256:ed8cbc7c126072fcd02450a0e367d3ccf3433c64b01f0c4f80016ddccb10d0c5"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_MINIMAL_CPU_PY312_IMAGE
-                  value: "quay.io/opendatahub/odh-workbench-jupyter-minimal-cpu-py312-ubi9@sha256:a2785b24efe1f160d1f6ac9d35c09113f4143dad784930d928db6c4e144d9741"
+                  value: "quay.io/opendatahub/odh-workbench-jupyter-minimal-cpu-py312-ubi9@sha256:6c8e92275d8910bd8a7bd11fa00c5d1e1aff18a84c4a15e8b20efb1452472ab4"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_MINIMAL_CUDA_PY312_IMAGE
                   value: "quay.io/opendatahub/odh-workbench-jupyter-minimal-cuda-py312-ubi9@sha256:753d8baead9b1ff52963536dcf688140eb7e80acb5e5578c1ebfa29b72fb99d0"
                 - name: RELATED_IMAGE_ODH_WORKBENCH_JUPYTER_MINIMAL_ROCM_PY312_IMAGE
@@ -1918,7 +1918,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:44289be3bad3df7dc715bd338ba4dc0e358b4d89e4027738d7159e41071ae88c"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:b4733a0ab356ed0d0def8203c9e45a2449c8ee7ee97968d741fb1c19f71bfa1a"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1970,7 +1970,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:44289be3bad3df7dc715bd338ba4dc0e358b4d89e4027738d7159e41071ae88c"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:b4733a0ab356ed0d0def8203c9e45a2449c8ee7ee97968d741fb1c19f71bfa1a"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2307,8 +2307,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-44289be3bad3df7dc715bd338ba4dc0e358b4d89e4027738d7159e41071ae88c-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:44289be3bad3df7dc715bd338ba4dc0e358b4d89e4027738d7159e41071ae88c"
+  - name: opendatahub-operator-b4733a0ab356ed0d0def8203c9e45a2449c8ee7ee97968d741fb1c19f71bfa1a-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:b4733a0ab356ed0d0def8203c9e45a2449c8ee7ee97968d741fb1c19f71bfa1a"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:eb943a32e5afa91a5ffcfd2ce910ed8fd631a8a54463897c6dd1fb65efe66944"
   - name: odh_dashboard_image
@@ -2378,7 +2378,7 @@ spec:
   - name: odh_workbench_jupyter_datascience_cpu_py312_image
     image: "quay.io/opendatahub/odh-workbench-jupyter-datascience-cpu-py312-ubi9@sha256:ed8cbc7c126072fcd02450a0e367d3ccf3433c64b01f0c4f80016ddccb10d0c5"
   - name: odh_workbench_jupyter_minimal_cpu_py312_image
-    image: "quay.io/opendatahub/odh-workbench-jupyter-minimal-cpu-py312-ubi9@sha256:a2785b24efe1f160d1f6ac9d35c09113f4143dad784930d928db6c4e144d9741"
+    image: "quay.io/opendatahub/odh-workbench-jupyter-minimal-cpu-py312-ubi9@sha256:6c8e92275d8910bd8a7bd11fa00c5d1e1aff18a84c4a15e8b20efb1452472ab4"
   - name: odh_workbench_jupyter_minimal_cuda_py312_image
     image: "quay.io/opendatahub/odh-workbench-jupyter-minimal-cuda-py312-ubi9@sha256:753d8baead9b1ff52963536dcf688140eb7e80acb5e5578c1ebfa29b72fb99d0"
   - name: odh_workbench_jupyter_minimal_rocm_py312_image
