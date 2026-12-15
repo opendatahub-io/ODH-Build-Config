@@ -120,6 +120,8 @@ ARG ODH_DASHBOARD_OPERATOR_E2E_GIT_URL=
 ARG ODH_DASHBOARD_OPERATOR_E2E_GIT_COMMIT=
 ARG ODH_RAY_IMAGE_TESTS_GIT_URL=
 ARG ODH_RAY_IMAGE_TESTS_GIT_COMMIT=
+ARG ODH_TRAINING_SERVICE_OPERATOR_GIT_URL=
+ARG ODH_TRAINING_SERVICE_OPERATOR_GIT_COMMIT=
 
 # Core bundle labels.
 LABEL operators.operatorframework.io.bundle.mediatype.v1=registry+v1
@@ -254,7 +256,9 @@ LABEL \
       odh-dashboard-operator-e2e.git.url="${ODH_DASHBOARD_OPERATOR_E2E_GIT_URL}" \
       odh-dashboard-operator-e2e.git.commit="${ODH_DASHBOARD_OPERATOR_E2E_GIT_COMMIT}" \
       odh-ray-image-tests.git.url="${ODH_RAY_IMAGE_TESTS_GIT_URL}" \
-      odh-ray-image-tests.git.commit="${ODH_RAY_IMAGE_TESTS_GIT_COMMIT}"
+      odh-ray-image-tests.git.commit="${ODH_RAY_IMAGE_TESTS_GIT_COMMIT}" \
+      odh-training-service-operator.git.url="${ODH_TRAINING_SERVICE_OPERATOR_GIT_URL}" \
+      odh-training-service-operator.git.commit="${ODH_TRAINING_SERVICE_OPERATOR_GIT_COMMIT}"
 
 LABEL com.redhat.component="odh-operator-bundle" \
       description="odh-operator-bundle" \
