@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:e4f03d3f76809f9868daf9a26a950ca1ac8a272558cb8266003f4d633d81588f"
-    createdAt: "2026-12-15T12:15:08Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:d1cb173ab023ab0d7a5f0a27603e2576e47e53247f59eb2c3289198fe4ffe3a0"
+    createdAt: "2026-12-15T12:28:04Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -244,7 +244,7 @@ metadata:
     ose-cli-etcd-image: registry.redhat.io/openshift4/ose-cli@sha256:4cfb4219f46c8cc25a5e567fd4cb8babe9a3778b0b86a1e354a3403994ef3677
     ose-etcd-image: registry.redhat.io/openshift4/ose-etcd@sha256:d3275cd886d13865937d225d8138db7f6b7bf59ac1a94d9fbe61e35286bee6ff
     operators.openshift.io/valid-subscription: '["OpenShift AI"]'
-  name: rhods-operator.3.7.0-ea.1
+  name: rhods-operator.3.7.0
   namespace: placeholder
   labels:
     operatorframework.io/arch.amd64: supported
@@ -1918,7 +1918,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:e4f03d3f76809f9868daf9a26a950ca1ac8a272558cb8266003f4d633d81588f"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:d1cb173ab023ab0d7a5f0a27603e2576e47e53247f59eb2c3289198fe4ffe3a0"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1970,7 +1970,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:e4f03d3f76809f9868daf9a26a950ca1ac8a272558cb8266003f4d633d81588f"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:d1cb173ab023ab0d7a5f0a27603e2576e47e53247f59eb2c3289198fe4ffe3a0"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2062,7 +2062,7 @@ spec:
   minKubeVersion: 1.25.0
   provider:
     name: Red Hat, Inc.
-  version: "3.7.0-ea.1"
+  version: "3.7.0"
   webhookdefinitions:
   - admissionReviewVersions:
     - v1
@@ -2308,8 +2308,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-e4f03d3f76809f9868daf9a26a950ca1ac8a272558cb8266003f4d633d81588f-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:e4f03d3f76809f9868daf9a26a950ca1ac8a272558cb8266003f4d633d81588f"
+  - name: opendatahub-operator-d1cb173ab023ab0d7a5f0a27603e2576e47e53247f59eb2c3289198fe4ffe3a0-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:d1cb173ab023ab0d7a5f0a27603e2576e47e53247f59eb2c3289198fe4ffe3a0"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:eb943a32e5afa91a5ffcfd2ce910ed8fd631a8a54463897c6dd1fb65efe66944"
   - name: odh_dashboard_image
