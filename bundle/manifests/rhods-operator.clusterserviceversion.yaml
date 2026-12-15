@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:7cb4e31e6124010be8aca8965299c0c849d931f54fc5e1c8ee98dbeb8b7a5ba0"
-    createdAt: "2026-12-15T19:13:40Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:5edcf18c402e2d4e3716ed872e0ce42a184b1170bad239feb86b99f1f2f83f16"
+    createdAt: "2026-12-15T19:17:15Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1513,7 +1513,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_KF_NOTEBOOK_CONTROLLER_IMAGE
                   value: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:eb943a32e5afa91a5ffcfd2ce910ed8fd631a8a54463897c6dd1fb65efe66944"
                 - name: RELATED_IMAGE_ODH_DASHBOARD_IMAGE
-                  value: "quay.io/opendatahub/odh-dashboard@sha256:ccc37b7575b450104f552023504f63b5b5e664b688e61233c45423c1ac01eada"
+                  value: "quay.io/opendatahub/odh-dashboard@sha256:f603e83e6c7bd2e1a8fe09af995f003ea386ef2c3c415784eb0e263e47ac4b45"
                 - name: RELATED_IMAGE_ODH_NOTEBOOK_CONTROLLER_IMAGE
                   value: "quay.io/opendatahub/odh-notebook-controller@sha256:277f534d115cc5dfd6f8390f7e62c3e7e24e38c4f657057dbec52f13a531108d"
                 - name: RELATED_IMAGE_ODH_DATA_SCIENCE_PIPELINES_OPERATOR_CONTROLLER_IMAGE
@@ -1920,7 +1920,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:7cb4e31e6124010be8aca8965299c0c849d931f54fc5e1c8ee98dbeb8b7a5ba0"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:5edcf18c402e2d4e3716ed872e0ce42a184b1170bad239feb86b99f1f2f83f16"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1972,7 +1972,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:7cb4e31e6124010be8aca8965299c0c849d931f54fc5e1c8ee98dbeb8b7a5ba0"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:5edcf18c402e2d4e3716ed872e0ce42a184b1170bad239feb86b99f1f2f83f16"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2309,12 +2309,12 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-7cb4e31e6124010be8aca8965299c0c849d931f54fc5e1c8ee98dbeb8b7a5ba0-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:7cb4e31e6124010be8aca8965299c0c849d931f54fc5e1c8ee98dbeb8b7a5ba0"
+  - name: opendatahub-operator-5edcf18c402e2d4e3716ed872e0ce42a184b1170bad239feb86b99f1f2f83f16-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:5edcf18c402e2d4e3716ed872e0ce42a184b1170bad239feb86b99f1f2f83f16"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:eb943a32e5afa91a5ffcfd2ce910ed8fd631a8a54463897c6dd1fb65efe66944"
   - name: odh_dashboard_image
-    image: "quay.io/opendatahub/odh-dashboard@sha256:ccc37b7575b450104f552023504f63b5b5e664b688e61233c45423c1ac01eada"
+    image: "quay.io/opendatahub/odh-dashboard@sha256:f603e83e6c7bd2e1a8fe09af995f003ea386ef2c3c415784eb0e263e47ac4b45"
   - name: odh_notebook_controller_image
     image: "quay.io/opendatahub/odh-notebook-controller@sha256:277f534d115cc5dfd6f8390f7e62c3e7e24e38c4f657057dbec52f13a531108d"
   - name: odh_data_science_pipelines_operator_controller_image
