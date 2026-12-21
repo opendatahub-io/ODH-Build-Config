@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:7bc08b0b7f0b809dabe6913a029c3635fa81e7b912fe4dc3497a058391f332d6"
-    createdAt: "2026-12-21T13:42:35Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:60614fc412474b8e457ac8fca2b645472f035e04fa4835b091ae51fee6fa5937"
+    createdAt: "2026-12-21T13:49:39Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1690,7 +1690,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_KSERVE_LOCALMODEL_CONTROLLER_IMAGE
                   value: "quay.io/opendatahub/odh-kserve-localmodel-controller@sha256:d2384a616ab0e364f828f4387c45dc45b57b3edbbfc469ee13ce3e59f06d092e"
                 - name: RELATED_IMAGE_ODH_KUBE_RBAC_PROXY_IMAGE
-                  value: "quay.io/opendatahub/odh-kube-rbac-proxy@sha256:20f4eb608c5853822ca7350b84f62c550f4e39ff6701da082d59da85aec9734d"
+                  value: "quay.io/opendatahub/odh-kube-rbac-proxy@sha256:67616ee10fbed696011e56a264dc9e7ac457221ca21d93f55457612004cb3742"
                 - name: RELATED_IMAGE_ODH_AI_GATEWAY_PAYLOAD_PROCESSING_E2E_IMAGE
                   value: "quay.io/opendatahub/ai-gateway-payload-processing-e2e@sha256:78e7d8d30b668069bc587becee10456515b1f39b7f9595e02e5d137dc4de6137"
                 - name: RELATED_IMAGE_ODH_EVAL_HUB_IMAGE
@@ -1929,7 +1929,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:7bc08b0b7f0b809dabe6913a029c3635fa81e7b912fe4dc3497a058391f332d6"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:60614fc412474b8e457ac8fca2b645472f035e04fa4835b091ae51fee6fa5937"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1981,7 +1981,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:7bc08b0b7f0b809dabe6913a029c3635fa81e7b912fe4dc3497a058391f332d6"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:60614fc412474b8e457ac8fca2b645472f035e04fa4835b091ae51fee6fa5937"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2318,8 +2318,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-7bc08b0b7f0b809dabe6913a029c3635fa81e7b912fe4dc3497a058391f332d6-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:7bc08b0b7f0b809dabe6913a029c3635fa81e7b912fe4dc3497a058391f332d6"
+  - name: opendatahub-operator-60614fc412474b8e457ac8fca2b645472f035e04fa4835b091ae51fee6fa5937-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:60614fc412474b8e457ac8fca2b645472f035e04fa4835b091ae51fee6fa5937"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:b35cdb4f1adc63412a3f3921a8c5a192aaa8cc6462bcdc4d29a33a6bc494b10c"
   - name: odh_dashboard_image
@@ -2491,7 +2491,7 @@ spec:
   - name: odh_kserve_localmodel_controller_image
     image: "quay.io/opendatahub/odh-kserve-localmodel-controller@sha256:d2384a616ab0e364f828f4387c45dc45b57b3edbbfc469ee13ce3e59f06d092e"
   - name: odh_kube_rbac_proxy_image
-    image: "quay.io/opendatahub/odh-kube-rbac-proxy@sha256:20f4eb608c5853822ca7350b84f62c550f4e39ff6701da082d59da85aec9734d"
+    image: "quay.io/opendatahub/odh-kube-rbac-proxy@sha256:67616ee10fbed696011e56a264dc9e7ac457221ca21d93f55457612004cb3742"
   - name: odh_ai_gateway_payload_processing_e2e_image
     image: "quay.io/opendatahub/ai-gateway-payload-processing-e2e@sha256:78e7d8d30b668069bc587becee10456515b1f39b7f9595e02e5d137dc4de6137"
   - name: odh_eval_hub_image
