@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:e5aecf3a09c623e165f3272336e4e055c2d88f18fe9974cc19d834236eafb42e"
-    createdAt: "2026-12-21T15:14:33Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:d820667068214bc6876ad53470bdc19098ecf751d43ddbb8d9ba59249b4176da"
+    createdAt: "2026-12-21T15:20:07Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1734,7 +1734,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_MCP_LIFECYCLE_OPERATOR_IMAGE
                   value: "quay.io/opendatahub/odh-mcp-lifecycle-operator@sha256:0a769cb6e5c94fc214b2369a669b1e5334000a9618b8abfbe3cd0397aa1a5792"
                 - name: RELATED_IMAGE_ODH_RHOAI_MCP_IMAGE
-                  value: "quay.io/opendatahub/odh-rhoai-mcp@sha256:73f98c26a5bb50b4334b9e5134f5546c3c36da730c02bbc71a3f6f10ef5a69b3"
+                  value: "quay.io/opendatahub/odh-rhoai-mcp@sha256:0a57a790b17eefb7aef0c0c20a4e5426f0c6f7c5e2ad50ae1fa66e65ef4ef70c"
                 - name: RELATED_IMAGE_ODH_CORE_BFF_IMAGE
                   value: "quay.io/opendatahub/odh-core-bff@sha256:b81f4a8ff56454ce36c6c08f086404fe89a190962f4f9d57e72e309aaa7b2b77"
                 - name: RELATED_IMAGE_ODH_FEAST_MODULE_OPERATOR_IMAGE
@@ -1929,7 +1929,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:e5aecf3a09c623e165f3272336e4e055c2d88f18fe9974cc19d834236eafb42e"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:d820667068214bc6876ad53470bdc19098ecf751d43ddbb8d9ba59249b4176da"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1981,7 +1981,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:e5aecf3a09c623e165f3272336e4e055c2d88f18fe9974cc19d834236eafb42e"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:d820667068214bc6876ad53470bdc19098ecf751d43ddbb8d9ba59249b4176da"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2318,8 +2318,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-e5aecf3a09c623e165f3272336e4e055c2d88f18fe9974cc19d834236eafb42e-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:e5aecf3a09c623e165f3272336e4e055c2d88f18fe9974cc19d834236eafb42e"
+  - name: opendatahub-operator-d820667068214bc6876ad53470bdc19098ecf751d43ddbb8d9ba59249b4176da-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:d820667068214bc6876ad53470bdc19098ecf751d43ddbb8d9ba59249b4176da"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:b35cdb4f1adc63412a3f3921a8c5a192aaa8cc6462bcdc4d29a33a6bc494b10c"
   - name: odh_dashboard_image
@@ -2535,7 +2535,7 @@ spec:
   - name: odh_mcp_lifecycle_operator_image
     image: "quay.io/opendatahub/odh-mcp-lifecycle-operator@sha256:0a769cb6e5c94fc214b2369a669b1e5334000a9618b8abfbe3cd0397aa1a5792"
   - name: odh_rhoai_mcp_image
-    image: "quay.io/opendatahub/odh-rhoai-mcp@sha256:73f98c26a5bb50b4334b9e5134f5546c3c36da730c02bbc71a3f6f10ef5a69b3"
+    image: "quay.io/opendatahub/odh-rhoai-mcp@sha256:0a57a790b17eefb7aef0c0c20a4e5426f0c6f7c5e2ad50ae1fa66e65ef4ef70c"
   - name: odh_core_bff_image
     image: "quay.io/opendatahub/odh-core-bff@sha256:b81f4a8ff56454ce36c6c08f086404fe89a190962f4f9d57e72e309aaa7b2b77"
   - name: odh_feast_module_operator_image
