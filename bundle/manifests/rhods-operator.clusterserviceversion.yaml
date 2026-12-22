@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:cdec3c4d334243bb64fae5f9d52a0d004b83c37a17fa82a022c9ee58066ebd80"
-    createdAt: "2026-12-22T18:31:21Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:a395f9599fb1163c3f76beaf30fecd05ece43aef0bf566357484df564203bf9b"
+    createdAt: "2026-12-22T18:41:36Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1642,7 +1642,7 @@ spec:
                 - name: RELATED_IMAGE_ODH_MLFLOW_IMAGE
                   value: "quay.io/opendatahub/mlflow@sha256:6468f38bf541531d8011523ba5ef093843917ed448e70d3b24050d2badf65b46"
                 - name: RELATED_IMAGE_ODH_MLFLOW_OPERATOR_IMAGE
-                  value: "quay.io/opendatahub/mlflow-operator@sha256:89dd52300efb1546b532092021f8d1b935e1d6568a5e9e55aab746f685f33959"
+                  value: "quay.io/opendatahub/mlflow-operator@sha256:da1ef91a4643ba174f29cbee3638eb0bda2ec5d51b022f9f135e2439e697225d"
                 - name: RELATED_IMAGE_ODH_TRAINING_ROCM64_TORCH29_PY312_IMAGE
                   value: "quay.io/opendatahub/odh-training-rocm64-torch29-py312@sha256:873a7ae8f44e975d6c98c08af6448b5688d0e57df0eb71e5911d249145b075cc"
                 - name: RELATED_IMAGE_ODH_TRAINING_CUDA128_TORCH29_PY312_IMAGE
@@ -1929,7 +1929,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:cdec3c4d334243bb64fae5f9d52a0d004b83c37a17fa82a022c9ee58066ebd80"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:a395f9599fb1163c3f76beaf30fecd05ece43aef0bf566357484df564203bf9b"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1981,7 +1981,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:cdec3c4d334243bb64fae5f9d52a0d004b83c37a17fa82a022c9ee58066ebd80"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:a395f9599fb1163c3f76beaf30fecd05ece43aef0bf566357484df564203bf9b"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2318,8 +2318,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-cdec3c4d334243bb64fae5f9d52a0d004b83c37a17fa82a022c9ee58066ebd80-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:cdec3c4d334243bb64fae5f9d52a0d004b83c37a17fa82a022c9ee58066ebd80"
+  - name: opendatahub-operator-a395f9599fb1163c3f76beaf30fecd05ece43aef0bf566357484df564203bf9b-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:a395f9599fb1163c3f76beaf30fecd05ece43aef0bf566357484df564203bf9b"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:b40e88fd07fbdb5aa023894ce0dc973ec92199487a44ac07a764c0c32a579303"
   - name: odh_dashboard_image
@@ -2443,7 +2443,7 @@ spec:
   - name: odh_mlflow_image
     image: "quay.io/opendatahub/mlflow@sha256:6468f38bf541531d8011523ba5ef093843917ed448e70d3b24050d2badf65b46"
   - name: odh_mlflow_operator_image
-    image: "quay.io/opendatahub/mlflow-operator@sha256:89dd52300efb1546b532092021f8d1b935e1d6568a5e9e55aab746f685f33959"
+    image: "quay.io/opendatahub/mlflow-operator@sha256:da1ef91a4643ba174f29cbee3638eb0bda2ec5d51b022f9f135e2439e697225d"
   - name: odh_training_rocm64_torch29_py312_image
     image: "quay.io/opendatahub/odh-training-rocm64-torch29-py312@sha256:873a7ae8f44e975d6c98c08af6448b5688d0e57df0eb71e5911d249145b075cc"
   - name: odh_training_cuda128_torch29_py312_image
