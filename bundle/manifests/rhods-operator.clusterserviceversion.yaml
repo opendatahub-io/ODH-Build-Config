@@ -118,8 +118,8 @@ metadata:
     capabilities: Full Lifecycle
     categories: AI/Machine Learning, Big Data
     certified: "False"
-    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:da423f8ee9c632c8f700b55e6f6cc22069ea923b1ff97b7749d93c76ac5a159a"
-    createdAt: "2026-12-22T20:37:08Z"
+    containerImage: "quay.io/opendatahub/opendatahub-operator@sha256:d533e0f55cc6fc51c359b864e2349b98c9bd151472fa99da6db5d7c765cae29d"
+    createdAt: "2026-12-22T20:39:35Z"
     description: Operator for deployment and management of Red Hat OpenShift AI
     features.operators.openshift.io/cnf: "false"
     features.operators.openshift.io/cni: "false"
@@ -1929,7 +1929,7 @@ spec:
                   value: registry.redhat.io/rhaii-fast/model-opt-cuda-rhel9@sha256:ea56805029a7e2c2d8fea46fbdc05c8a2dddf0f1d7afb4c49fb5c739a3a7be46
                 - name: RELATED_IMAGE_OSC_STORAGE_HELPER_IMAGE
                   value: registry.redhat.io/openshift-sandboxed-containers/osc-storage-helper@sha256:c65fb8f12888705d4989d6b8f0e4e3f144224b43f72b609d5f496e77b3b73917
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:da423f8ee9c632c8f700b55e6f6cc22069ea923b1ff97b7749d93c76ac5a159a"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:d533e0f55cc6fc51c359b864e2349b98c9bd151472fa99da6db5d7c765cae29d"
                 imagePullPolicy: Always
                 livenessProbe:
                   httpGet:
@@ -1981,7 +1981,7 @@ spec:
                 - -r
                 - /opt/manifests-template/.
                 - /opt/manifests/
-                image: "quay.io/opendatahub/opendatahub-operator@sha256:da423f8ee9c632c8f700b55e6f6cc22069ea923b1ff97b7749d93c76ac5a159a"
+                image: "quay.io/opendatahub/opendatahub-operator@sha256:d533e0f55cc6fc51c359b864e2349b98c9bd151472fa99da6db5d7c765cae29d"
                 imagePullPolicy: Always
                 name: copy-manifests
                 resources:
@@ -2318,8 +2318,8 @@ spec:
     type: MutatingAdmissionWebhook
     webhookPath: /mutate-prometheus-monitors
   relatedImages:
-  - name: opendatahub-operator-da423f8ee9c632c8f700b55e6f6cc22069ea923b1ff97b7749d93c76ac5a159a-annotation
-    image: "quay.io/opendatahub/opendatahub-operator@sha256:da423f8ee9c632c8f700b55e6f6cc22069ea923b1ff97b7749d93c76ac5a159a"
+  - name: opendatahub-operator-d533e0f55cc6fc51c359b864e2349b98c9bd151472fa99da6db5d7c765cae29d-annotation
+    image: "quay.io/opendatahub/opendatahub-operator@sha256:d533e0f55cc6fc51c359b864e2349b98c9bd151472fa99da6db5d7c765cae29d"
   - name: odh_kf_notebook_controller_image
     image: "quay.io/opendatahub/kubeflow-notebook-controller@sha256:b40e88fd07fbdb5aa023894ce0dc973ec92199487a44ac07a764c0c32a579303"
   - name: odh_dashboard_image
